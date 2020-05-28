@@ -216,11 +216,11 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | indoors                           |   |
 | instance                          | player is in an instance                              |
 | instance:\<instanceID>            | player is in instance with given ID                   |
-| instance:\<arena\|pvp\|party\|raid\|scenario> | player is in instance with given type         |
+| instance:\<type>                  | One of: arena, pvp, party, raid, scenario             |
 | jump                              | jumped in the last 2 seconds                          |
 | map:\<uiMapID                     | player is on given map - see /litemount maps, checks along the whole map path  |
 | map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
-| mod or mod:\<alt\|ctrl\|shift>      | [mod:alt/ctrl] works if either are held               |
+| mod or mod:\<alt\|ctrl\|shift>    | [mod:alt/ctrl] works if either are held             |
 | mounted                           |   |
 | moving                            |   |
 | name:\<characterName>             | @unit has specified name, default player              |
