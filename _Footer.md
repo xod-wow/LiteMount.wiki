@@ -1,1 +1,1 @@
-Footer here
+https://www.curseforge.com/wow/addons/litemount
