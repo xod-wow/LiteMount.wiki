@@ -1,5 +1,7 @@
 ## LiteMount - A World of Warcraft Addon
 
+https://www.curseforge.com/wow/addons/litemount
+
 Customizable random mount summoning, since 2011.
 
 LiteMount supports journal mounts, Travel Form, Ghost Wolf, Running
