@@ -1,7 +1,7 @@
 To report issues with LiteMount, either:
 
-1. leave a comment on the [curse page](https://wow.curseforge.com/projects/litemount); or
-1. enter an issue into the CurseForge [issue tracker](https://wow.curseforge.com/projects/litemount/issues).
+1. leave a comment on the [curse page](https://www.curseforge.com/wow/addons/litemount); or
+1. enter an issue into the CurseForge [issue tracker](https://www.curseforge.com/wow/addons/litemount/issues).
 
 Please try to include answers to as much of this information as possible:
 
