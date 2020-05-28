@@ -1,4 +1,6 @@
-To prioritize particular mounts per spec:
+To prioritize particular mounts per spec, choose one of the options below.
+
+See also: http://wowwiki.wikia.com/wiki/SpecializationID
 
 ## Option A:
 
