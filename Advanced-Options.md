@@ -103,7 +103,7 @@ You can create and assign your own additional mount flags.
 The Limit action limits the set of mounts that will be considered by
 all later action list lines.
 
-The EndLimit action reverts the list of mounts to that prior to the most
+The Endlimit action reverts the list of mounts to that prior to the most
 recent Limit action.
 
  
