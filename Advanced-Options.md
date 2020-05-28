@@ -1,5 +1,3 @@
-# Advanced Options
-
 The Advanced Options sub-panel in the LiteMount settings exposes some of
 the addon's internal workings to allow more advanced customization. You
 can see and edit the action lists that are associated with each of the
