@@ -84,9 +84,9 @@ be negated with ~SELECTION.
 
 A selection that is all numbers is an exact mount spell ID to match.
 
-The selection mt:<n> matches mounts with mountType <n>.
+The selection mt:\<n\> matches mounts with mountType \<n\>.
 
-The selection id:<n> matches exactly the one mount with mountID <n>
+The selection id:\<n\> matches exactly the one mount with mountID \<n\>
 
 All other selections are either an exact mount name, or a mount flag to
 match. The default set of mount flags actions is:
