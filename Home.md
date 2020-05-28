@@ -34,14 +34,13 @@ missing [here](https://worldofwarcraft.com/en-us/character/us/nagrand/xodiv/coll
 buy a mount I am missing from the shop and send it to me
 during checkout to my email address <mib@post.com>.
 
-Otherwise, please continue to enjoy LiteMount for free and just have
-fun playing WoW.
+Otherwise, please continue to enjoy LiteMount for free and just have fun playing WoW.
 
  
 ## Localization
 
 LiteMount supports all languages. Please help with translations using
-the [CurseForge localization too](https://www.curseforge.com/wow/addons/litemount/localization).
+the [CurseForge localization tool](https://www.curseforge.com/wow/addons/litemount/localization).
 
  
 ## Profiles
