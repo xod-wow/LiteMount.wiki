@@ -187,60 +187,71 @@ ENDIF
 
 These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
-- achievement:\<achievementID>
-- aura:\<spellID>
-- breathbar
-- canexitvehicle
-- channeling
-- class:\<classname>
-- dead
-- draw:\<x>/\<y> - random, x chances in y, deck-of-cards style, max y=52
-- equipped:\<itemID> or equipped:\<itemType> - includes mount equipment
-- exists or exists:\<unit> - defaults to "target"
-- extra or extra:\<spellID> - extra action button
-- faction:Horde or faction:Alliance
-- falling
-- false
-- floating - on the water surface, based on jumping out
-- flyable - flyable area, better than the blizzard macro version
-- flying - currently flying (on a flying mount)
-- form:\<formID> - shapeshift form, /dump GetShapeshiftForm()
-- group or group:raid - default is "party"
-- harm:\<unit> - default is "target"
-- help:\<unit> - default is "target"
-- indoors
-- instance or instance:\<instanceID> or instance:\<arena|pvp|party|raid|scenario>
-- jump - jumped in the last 2 seconds
-- map:\<uiMapID> - see /litemount maps, checks along the whole map path
-- map:\*\<uiMapID> - prefix with * to check exactly the current map
-- mod or mod:\<alt|ctrl|shift> - [mod:alt/ctrl] works if either are held
-- mounted
-- moving
-- name:\<characterName>
-- outdoors
-- party:\<unit> - unit is in our party, default "target"
-- pet or pet:\<petName> or pet:<petFamily>
-- profession:\<id or name>
-- pvp
-- qfc:\<questid> - IsQuestFlaggedCompleted
-- race:\<raceName> - second return value from /dump UnitRace("player")
-- raid:\<unit> - unit is in our raid, default "target"
-- random:\<percent> - random roll percentage chance
-- realm:\<realmName> - as returned by /dump GetRealmName()
-- role:\<roleName> - assigned LFG role, DAMAGER/HEALER/TANK
-- resting
-- sameunit:\<unit> - e.g., sameunit:target
-- sex:\<n> - 2 = male, 3 = female
-- shapeshift
-- spec:\<specNum> or spec:\<specRole> - DAMAGER/HEALER/TANK
-- stealthed
-- submerged - in water, not floating
-- swimming - in water, includes floating
-- talent:\<row\>/\<talent\>
-- tracking:\<name> - same as on the minimap button menu, e.g. "Find Herbs"
-- true
-- waterwalking - can walk on water (mount equipment or buff)
-- xmog:\<slotNum\>/\<appearanceID\> - /litemount xmog \<slotNum\> shows current
+| Condition                         | Description   |
+| ---                               | ---           |
+| achievement:\<achievementID>      |               |
+| aura:\<spellID>                   | buff or debuff spellID is on @unit (default player)   |
+| breathbar                         | player has the breath bar from being underwater       |
+| canexitvehicle                    |  |
+| channeling                        | @unit is channeling a spell (default player)          |
+| class:\<classname>                | any of the values from UnitClass(@unit), default player  |
+| dead                              | @unit is dead (default player  |
+| draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
+| equipped:\<itemID>                | includes mount equipment  |
+| equipped:\<itemType>              | [Item Types](https://wow.gamepedia.com/ItemType)      |
+| exists                            | @unit exists (default target)                         |
+| extra                             | player has extra action button                        |
+| extra:\<spellID>                  | player has extra action button with given spell       |
+| faction:Horde or faction:Alliance |   |
+| falling                           | falling for more than 1 second                        |
+| false                             |   |
+| floating                          | on the water surface, based on jumping out            |
+| flyable                           | flyable area, better than the blizzard macro version  |
+| flying                            | currently flying (on a flying mount)                  |
+| form:\<formID>                    | see [GetShapeshiftForm](https://wow.gamepedia.com/API_GetShapeshiftForm)  |
+| group _or_ group:party            | player is in a party group                            |
+| group:raid                        | player is in a raid group                             |
+| harm                              | @unit is hostile, default target                      |
+| help                              | @unit is friendly, default target                     |
+| indoors                           |   |
+| instance                          | player is in an instance                              |
+| instance:\<instanceID>            | player is in instance with given ID                   |
+| instance:\<arena|pvp|party|raid|scenario> | player is in instance with given type         |
+| jump                              | jumped in the last 2 seconds                          |
+| map:\<uiMapID                     | player is on given map - see /litemount maps, checks along the whole map path  |
+| map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
+| mod or mod:\<alt|ctrl|shift>      | [mod:alt/ctrl] works if either are held               |
+| mounted                           |   |
+| moving                            |   |
+| name:\<characterName>             | @unit has specified name, default player              |
+| outdoors                          |   |
+| party:\<unit>                     | unit is in our party, default target                  |
+| pet                               | @unit has a pet, default player                       |
+| pet:\<petName>                    | @unit has pet with specified name                     |
+| or pet:\<petFamily>               | See [UnitCreatureFamily(https://wow.gamepedia.com/API_UnitCreatureFamily)  |
+| profession:\<id or name>          | Player has specified profession                       |
+| pvp                               | @unit is pvp flagged, default player                  |
+| qfc:\<questid>                    | IsQuestFlaggedCompleted                               |
+| race:\<raceName>                  | second return value from /dump UnitRace("player")     |
+| raid:\<unit>                      | @unit is in our raid, default "target"                |
+| random:\<percent>                 | random roll percentage chance                         |
+| realm:\<realmName>                | as returned by /dump GetRealmName()                   |
+| role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
+| resting                           |   |
+| sameunit:\<unit>                  | @unit and argument are the same unit                  |
+| sex:\<n>                          | 2 = male, 3 = female                                  |
+| shapeshift                        | player is shapeshifted                                |
+| spec:\<specNum>                   | 1/2/3/4                                               |
+| spec:\<specID>                    | See [SpecializationID](http://wowwiki.wikia.com/wiki/SpecializationID)  |
+| spec:\<specRole>                  | DAMAGER/HEALER/TANK                                   |
+| stealthed                         | player is stealthed                                   |
+| submerged                         | in water, not floating                                |
+| swimming                          | in water, includes floating                           |
+| talent:\<row\>/\<talent\>         |   |
+| tracking:\<name>                  | same as on the minimap button menu, e.g. "Find Herbs" |
+| true                              |   |
+| waterwalking                      | can walk on water (mount equipment or buff)           |
+| xmog:\<slotNum\>/\<appearanceID\> | /litemount xmog \<slotNum\> shows current             |
 
   
 ## Variables
