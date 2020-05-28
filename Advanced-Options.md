@@ -187,58 +187,58 @@ ENDIF
 
 These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
-| Condition                         | Description   |
-| ---                               | ---           |
-| achievement:\<achievementID>      |               |
-| aura:\<spellID>                   | buff or debuff spellID is on @unit (default player)   |
+| Condition                         | Description                                           |
+| ---                               | ---                                                   |
+| achievement:\<achievementID>      |                                                       |
+| aura:\<spellID>                   | buff or debuff spellID is on unit (default player)    |
 | breathbar                         | player has the breath bar from being underwater       |
-| canexitvehicle                    |  |
-| channeling                        | @unit is channeling a spell (default player)          |
-| class:\<classname>                | any of the values from UnitClass(@unit), default player  |
-| dead                              | @unit is dead (default player  |
+| canexitvehicle                    |                                                       |
+| channeling                        | unit is channeling a spell (default player)           |
+| class:\<classname>                | any of the values from UnitClass(unit), default player)  |
+| dead                              | unit is dead (default player                          |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
-| equipped:\<itemID>                | includes mount equipment  |
+| equipped:\<itemID>                | includes mount equipment                              |
 | equipped:\<itemType>              | [Item Types](https://wow.gamepedia.com/ItemType)      |
-| exists                            | @unit exists (default target)                         |
+| exists                            | unit exists (default target)                          |
 | extra                             | player has extra action button                        |
 | extra:\<spellID>                  | player has extra action button with given spell       |
-| faction:Horde or faction:Alliance |   |
+| faction:Horde or faction:Alliance |                                                       |
 | falling                           | falling for more than 1 second                        |
-| false                             |   |
+| false                             |                                                       |
 | floating                          | on the water surface, based on jumping out            |
 | flyable                           | flyable area, better than the blizzard macro version  |
 | flying                            | currently flying (on a flying mount)                  |
 | form:\<formID>                    | see [GetShapeshiftForm](https://wow.gamepedia.com/API_GetShapeshiftForm)  |
 | group _or_ group:party            | player is in a party group                            |
 | group:raid                        | player is in a raid group                             |
-| harm                              | @unit is hostile, default target                      |
-| help                              | @unit is friendly, default target                     |
-| indoors                           |   |
+| harm                              | unit is hostile, default target                       |
+| help                              | unit is friendly, default target                      |
+| indoors                           |                                                       |
 | instance                          | player is in an instance                              |
 | instance:\<instanceID>            | player is in instance with given ID                   |
 | instance:\<type>                  | One of: arena, pvp, party, raid, scenario             |
 | jump                              | jumped in the last 2 seconds                          |
 | map:\<uiMapID                     | player is on given map - see /litemount maps, checks along the whole map path  |
 | map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
-| mod or mod:\<alt\|ctrl\|shift>    | [mod:alt/ctrl] works if either are held             |
-| mounted                           |   |
-| moving                            |   |
-| name:\<characterName>             | @unit has specified name, default player              |
-| outdoors                          |   |
+| mod or mod:\<alt\|ctrl\|shift>    | [mod:alt/ctrl] works if either are held               |
+| mounted                           |                                                       |
+| moving                            |                                                       |
+| name:\<characterName>             | unit has specified name, default player               |
+| outdoors                          |                                                       |
 | party:\<unit>                     | unit is in our party, default target                  |
-| pet                               | @unit has a pet, default player                       |
-| pet:\<petName>                    | @unit has pet with specified name                     |
+| pet                               | unit has a pet, default player                        |
+| pet:\<petName>                    | unit has pet with specified name                      |
 | or pet:\<petFamily>               | See [UnitCreatureFamily(https://wow.gamepedia.com/API_UnitCreatureFamily)  |
 | profession:\<id or name>          | Player has specified profession                       |
-| pvp                               | @unit is pvp flagged, default player                  |
+| pvp                               | unit is pvp flagged, default player                   |
 | qfc:\<questid>                    | IsQuestFlaggedCompleted                               |
 | race:\<raceName>                  | second return value from /dump UnitRace("player")     |
-| raid:\<unit>                      | @unit is in our raid, default "target"                |
+| raid:\<unit>                      | unit is in our raid, default "target"                 |
 | random:\<percent>                 | random roll percentage chance                         |
 | realm:\<realmName>                | as returned by /dump GetRealmName()                   |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
-| resting                           |   |
-| sameunit:\<unit>                  | @unit and argument are the same unit                  |
+| resting                           |                                                       |
+| sameunit:\<unit>                  | unit and argument are the same unit                   |
 | sex:\<n>                          | 2 = male, 3 = female                                  |
 | shapeshift                        | player is shapeshifted                                |
 | spec:\<specNum>                   | 1/2/3/4                                               |
@@ -247,9 +247,9 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | stealthed                         | player is stealthed                                   |
 | submerged                         | in water, not floating                                |
 | swimming                          | in water, includes floating                           |
-| talent:\<row\>/\<talent\>         |   |
+| talent:\<row\>/\<talent\>         |                                                       |
 | tracking:\<name>                  | same as on the minimap button menu, e.g. "Find Herbs" |
-| true                              |   |
+| true                              |                                                       |
 | waterwalking                      | can walk on water (mount equipment or buff)           |
 | xmog:\<slotNum\>/\<appearanceID\> | /litemount xmog \<slotNum\> shows current             |
 
