@@ -1,4 +1,4 @@
-[LiteMount Documentation Home](Home)
+[LiteMount Documentation Home](Home)  
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/litemount)
 
 [Settings](Settings)  
