@@ -1,5 +1,3 @@
-## LiteMount - A World of Warcraft Addon
-
 https://www.curseforge.com/wow/addons/litemount
 
 ![](https://media.forgecdn.net/attachments/219/472/litemount_mountpreview734.jpeg)
