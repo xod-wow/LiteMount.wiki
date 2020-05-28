@@ -190,16 +190,16 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | Condition                         | Description                                           |
 | ---                               | ---                                                   |
 | achievement:\<achievementID>      |                                                       |
-| aura:\<spellID>                   | buff or debuff spellID is on unit (default player)    |
+| aura:\<spellID>                   | buff or debuff spellID is on unit, default player     |
 | breathbar                         | player has the breath bar from being underwater       |
 | canexitvehicle                    |                                                       |
-| channeling                        | unit is channeling a spell (default player)           |
-| class:\<classname>                | any of the values from UnitClass(unit), default player)  |
-| dead                              | unit is dead (default player                          |
+| channeling                        | unit is channeling a spell, default player            |
+| class:\<classname>                | any return from UnitClass(unit), default player       |
+| dead                              | unit is dead, default player                          |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
 | equipped:\<itemID>                | includes mount equipment                              |
 | equipped:\<itemType>              | [Item Types](https://wow.gamepedia.com/ItemType)      |
-| exists                            | unit exists (default target)                          |
+| exists                            | unit exists, default target                           |
 | extra                             | player has extra action button                        |
 | extra:\<spellID>                  | player has extra action button with given spell       |
 | faction:Horde or faction:Alliance |                                                       |
@@ -232,9 +232,9 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | profession:\<id or name>          | Player has specified profession                       |
 | pvp                               | unit is pvp flagged, default player                   |
 | qfc:\<questid>                    | IsQuestFlaggedCompleted                               |
-| race:\<raceName>                  | second return value from /dump UnitRace("player")     |
+| race:\<raceName>                  | any return value from UnitRace(unit), default player  |
 | raid:\<unit>                      | unit is in our raid, default "target"                 |
-| random:\<percent>                 | random roll percentage chance                         |
+| random:\<percent>                 | random roll percentage chance, 1-100                  |
 | realm:\<realmName>                | as returned by /dump GetRealmName()                   |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
 | resting                           |                                                       |
