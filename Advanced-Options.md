@@ -98,7 +98,7 @@ match. The default set of mount flags actions is:
 You can create and assign your own additional mount flags.
 
  
-## Limit / EndLimit
+## Limit / Endlimit
 
 The Limit action limits the set of mounts that will be considered by
 all later action list lines.
