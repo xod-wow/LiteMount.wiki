@@ -218,7 +218,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | instance:\<instanceID>            | player is in instance with given ID                   |
 | instance:\<type>                  | One of: arena, pvp, party, raid, scenario             |
 | jump                              | jumped in the last 2 seconds                          |
-| map:\<uiMapID                     | player is on given map - see /litemount maps, checks along the whole map path  |
+| map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path  |
 | map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
 | mod or mod:\<alt\|ctrl\|shift>    | [mod:alt/ctrl] works if either are held               |
 | mounted                           |                                                       |
