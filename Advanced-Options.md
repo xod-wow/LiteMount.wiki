@@ -45,8 +45,8 @@ Macro
 
 The format of a LiteMount action list is:
 
-- Lines beginning with # are comments and are ignored.
 - Each line is run in turn until one succeeds.
+- Lines beginning with # are comments and are ignored.
 - Each line contains an action, optionally a set of tests to restrict when the action is tried, and finally a set of action parameters.
 - Each test is contained inside square brackets []
 - Tests are logically OR-ed; they are successful if ANY match.
