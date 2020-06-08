@@ -189,7 +189,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
 | Condition                         | Description                                           |
 | ---                               | ---                                                   |
-| achievement:\<achievementID>      |                                                       |
+| achievement:\<achievementID>      | player has completed achievement                      |
 | aura:\<spellID>                   | buff or debuff spellID is on unit, default player     |
 | breathbar                         | player has the breath bar from being underwater       |
 | canexitvehicle                    |                                                       |
@@ -228,7 +228,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | party:\<unit>                     | unit is in our party, default target                  |
 | pet                               | unit has a pet, default player                        |
 | pet:\<petName>                    | unit has pet with specified name                      |
-| or pet:\<petFamily>               | See [UnitCreatureFamily(https://wow.gamepedia.com/API_UnitCreatureFamily)  |
+| pet:\<petFamily>                  | See [UnitCreatureFamily(https://wow.gamepedia.com/API_UnitCreatureFamily)  |
 | profession:\<id or name>          | Player has specified profession                       |
 | pvp                               | unit is pvp flagged, default player                   |
 | qfc:\<questid>                    | IsQuestFlaggedCompleted                               |
@@ -238,7 +238,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | realm:\<realmName>                | as returned by /dump GetRealmName()                   |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
 | resting                           |                                                       |
-| sameunit:\<unit>                  | unit and argument are the same unit                   |
+| sameunit:\<unit>                  | unit (default player) and argument are the same unit  |
 | sex:\<n>                          | 2 = male, 3 = female                                  |
 | shapeshift                        | player is shapeshifted                                |
 | spec:\<specNum>                   | 1/2/3/4                                               |
