@@ -234,7 +234,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | pvp                               | unit is pvp flagged, default player                   |
 | qfc:\<questid>                    | IsQuestFlaggedCompleted                               |
 | race:\<raceName>                  | any return value from UnitRace(unit), default player  |
-| raid:\<unit>                      | unit is in our raid, default "target"                 |
+| raid                              | unit is in our raid, default "target"                 |
 | random:\<percent>                 | random roll percentage chance, 1-100                  |
 | realm:\<realmName>                | as returned by /dump GetRealmName()                   |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
