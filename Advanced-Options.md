@@ -226,7 +226,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | moving                            |                                                       |
 | name:\<characterName>             | unit has specified name, default player               |
 | outdoors                          |                                                       |
-| party:                            | unit is in our party, default target                  |
+| party                             | unit is in our party, default target                  |
 | pet                               | unit has a pet, default player                        |
 | pet:\<petName>                    | unit has pet with specified name                      |
 | pet:\<petFamily>                  | See [UnitCreatureFamily(https://wow.gamepedia.com/API_UnitCreatureFamily)  |
