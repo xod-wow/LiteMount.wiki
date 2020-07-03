@@ -173,8 +173,7 @@ equip items.
 
 ## IF / ELSEIF / ELSE / END
 
-Flow control options. These take no parameters but operate off the given
-[conditions].
+Flow control options. These take no parameters but operate off the given [conditions]. The conditions use the same format as all other action lines, with one or more conditions inside square brackets.
 
 E.g.,
 
