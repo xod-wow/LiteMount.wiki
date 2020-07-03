@@ -196,7 +196,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | channeling                        | unit is channeling a spell, default player            |
 | class:\<classname>                | any return from UnitClass(unit), default player       |
 | dead                              | unit is dead, default player                          |
-| difficulty:\<n>                   | [Instance difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
+| difficulty:\<difficultyID>        | See [difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
 | equipped:\<itemID>                | includes mount equipment                              |
 | equipped:\<itemType>              | [Item Types](https://wow.gamepedia.com/ItemType)      |
