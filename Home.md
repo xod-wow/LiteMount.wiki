@@ -50,15 +50,15 @@ of most of the settings pages.
 
 The following settings are per-profile:
 
+- Extra mount flags (from the Advanced Options panel).
+- Changes to mount flags (from the Mounts panel).
 - Enabled/disabled setting for each mount.
 - Copy Target's Mount.
 - Automatically exclude newly added mounts.
 - Advanced action lists (for buttons 1-4).
 
 The following settings are global:
-
-- Extra mount flags (from the Advanced Options panel).
-- Changes to mount flags (from the Mounts panel).
+- None.
 
 And these settings are per-character and not shared:
 
