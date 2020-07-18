@@ -30,8 +30,8 @@ swimming.
 
 If you are a rich person and would like to support me, I would love you
 to buy me a mount from the Blizzard store. You can see the mounts I am
-missing [here](https://worldofwarcraft.com/en-us/character/us/nagrand/xodiv/collections/mounts),
-buy a mount I am missing from the shop and send it to me
+missing [here](https://simplearmory.com/#/us/nagrand/xodiv/collectable/mounts),
+buy a mount I am missing from the shop _in US region_ and send it to me
 during checkout to my email address <mib@post.com>.
 
 Otherwise, please continue to enjoy LiteMount for free and just have fun playing WoW.
