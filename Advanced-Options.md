@@ -11,7 +11,7 @@ and use them in action lists.
 
 ## Example
 
-This is the default action list from LiteMount 8.3.5:
+This is the default action list from LiteMount 9.0.1:
 
 ```
 # Slow Fall, Levitate, Zen Flight, Glide
@@ -26,15 +26,13 @@ Mount [map:1355,flyable,qfc:56766] mt:254
 Mount [map:203,submerged] mt:232
 # AQ-only bugs in the raid zone
 Mount [instance:531] mt:241
-# The Nagrand (WoD) mounts can interact while mounted
-Mount [map:550,noflyable,nosubmerged] 164222/165803
 # Use Arcanist's Manasaber if it will disguise you
-Mount [nosubmerged,extra:202477] id:881
-Mount [nosubmerged,aura:202477] id:881
-IF [mod:shift,flyable][mod:shift,waterwalking]
- Limit RUN/WALK,~FLY
+IF [extra:202477][aura:202477]
+  Mount [nosubmerged] id:881
 END
-SmartMount {CLASS}/{RACE}/{FACTION}
+IF [mod:shift,flyable][mod:shift,waterwalking]
+  Limit RUN/WALK,~FLY
+END
 SmartMount
 Macro
 ```
