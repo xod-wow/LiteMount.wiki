@@ -4,7 +4,7 @@ From the **Mounts** sub-panel you can see a scroll-able list of all your mounts,
 
 You can filter the list of mounts by using the drop-down menu and search box at the top of the panel.
 
-1. Set the priority of each mount with the arrow using the arrows to the right of the mount name.
+1. Set the priority of each mount using the arrows to the right of the mount name.
 1. Set the prioriry for all of the currently displayed mounts the arrows in the header row.
 1. Set the flags using the check boxes on the right side.
 
