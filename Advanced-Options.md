@@ -199,7 +199,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | equipped:\<itemID>                | includes mount equipment                              |
 | equipped:\<itemType>              | [Item Types](https://wow.gamepedia.com/ItemType)      |
 | exists                            | unit exists, default target                           |
-[ elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true  |
+| elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true  |
 | extra                             | player has extra action button                        |
 | extra:\<spellID>                  | player has extra action button with given spell       |
 | faction:Horde or faction:Alliance |                                                       |
