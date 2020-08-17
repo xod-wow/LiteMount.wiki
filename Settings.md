@@ -5,7 +5,7 @@ From the **Mounts** sub-panel you can see a scroll-able list of all your mounts,
 You can filter the list of mounts by using the drop-down menu and search box at the top of the panel.
 
 1. Set the priority of each mount using the arrows to the right of the mount name.
-1. Set the prioriry for all of the currently displayed mounts the arrows in the header row.
+1. Set the priority for all of the currently displayed mounts with the arrows in the header row.
 1. Set the flags using the check boxes on the right side.
 
 You can individually toggle these default flags, as well as any you define yourself using the Advanced Options: SWIM, FLY, RUN, WALK, FAVORITES.
