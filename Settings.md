@@ -16,4 +16,4 @@ Setting the LiteMount flags does not change what the mount can do, only when Lit
 
 If you get confused click the "Defaults" button and then "Just this addon" from the dialog box that pops up to reset LiteMount's options.
 
-The mount settings are stored in a profile, which is selectable per-character. Use the drop-down menu at the top right of the mounts list panel to select a profile, and create or delete profiles.
+The mount settings are stored in a profile, which is selectable per-character. Use the drop-down menu at the top right of the mounts list panel to select a profile, and to create and delete profiles.
