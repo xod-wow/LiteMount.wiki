@@ -75,7 +75,7 @@ The format of a LiteMount action list is:
 The `Limit`, `Mount` and `SmartMount` actions take a MOUNTS parameter.
 
 The parameter is a comma separated list of mount selections, all of which
-must match ("AND"). Selections may additionally be separated with /
+must match ("AND") for a mount to be included. Selections may additionally be separated with /
 (slash), which matches any of those conditions ("OR"). Selections may
 be negated with ~SELECTION.
 
