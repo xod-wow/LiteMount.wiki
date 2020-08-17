@@ -10,11 +10,9 @@ To create and pick up a macro to trigger LiteMount, so you can drop it onto an a
 
 `/litemount macro`
 
-To enable/disable the mount you are currently riding:
+To set the priority (0-3) of the mount you are currently riding:
 
-`/litemount enable`
-`/litemount disable`
-`/litemount toggle`
+`/litemount priority \<n>`
 
 To list mounts containing some text:
 
