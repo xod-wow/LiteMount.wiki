@@ -13,4 +13,4 @@ Then:
 
 Most maps in WoW are in a hierarchy, and the [map] condition will match anywhere in the entire path to your current map. So you can, for example, put in the ID for an entire continent.
 
-If you want to match only a specific map ID, prefix the ID with an asterisk: `]map:*MapID\`
+If you want to match only a specific map ID, prefix the ID with an asterisk: `[map:*MapID]`
