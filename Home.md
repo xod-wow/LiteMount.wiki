@@ -8,7 +8,7 @@ Talbuk/Frostwolf War Wolf and other zone-specific mounts.
 
 LiteMount excludes flying mounts in areas where you can't fly.
 
-![](https://media.forgecdn.net/attachments/308/629/screen-shot-2020-08-17-at-11.png)
+![](images/Mounts-Settings.jpg)
 
 ## How To Use
 
