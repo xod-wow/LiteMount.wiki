@@ -4,11 +4,11 @@ From the **Mounts** sub-panel you can see a scroll-able list of all your mounts,
 
 You can filter the list of mounts by using the drop-down menu and search box at the top of the panel.
 
-1. Enable or disable use of each mount with the checkbox at the left side of the line for that mount.
-1. Enable or disable all of the currently displayed mounts with the checkbox at the top left.
-1. Override where the mount should be summoned with the flags on the right side.
+1. Set the priority of each mount with the arrow using the arrows to the right of the mount name.
+1. Set the prioriry for all of the currently displayed mounts the arrows in the header row.
+1. Set the flags using the check boxes on the right side.
 
-You can individually toggle these default flags, as well as any you define yourself using the Advanced Options: SWIM, FLOAT, FLY, RUN, WALK, FAVORITES.
+You can individually toggle these default flags, as well as any you define yourself using the Advanced Options: SWIM, FLY, RUN, WALK, FAVORITES.
 
 A flag you have changed from the default will have a red background on the checkbox.
 
