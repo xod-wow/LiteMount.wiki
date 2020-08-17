@@ -8,7 +8,7 @@ By default, LiteMount looks for a usable action in the following list (in this o
 1. Mount a Vash'jir seahorse : if you are in Vash'jir underwater.
 1. Mount an AQ Battle Tank : if you are in Ahn'qiraj
 1. Mount Arcanist's Manasaber : if you can cast Masquerade in Suramar.
-1. Mount a swimming mount : if you have been swimming for more than 1s.
+1. Mount a swimming mount : if you have been swimming for more than 1s and SHIFT is not held down.
 1. Mount a flying mount : if you are in a flyable area and one is usable, and SHIFT is not held down.
 1. Mount a ground mount : if one is usable.
 1. Mount a slow ground mount : if one is usable.
