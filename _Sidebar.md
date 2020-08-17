@@ -2,7 +2,7 @@
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/litemount)
 
 [Settings](Settings)  
-[Mount Selection Priority](Mount-Selection-Priority)  
+[Mount Selection Order](Mount-Selection-Order)  
 [Macro Settings](Macro-Settings)  
 [LiteMount in Your Macros](LiteMount-in-Your-Macros)  
 [Slash Commands](Slash-Commands)  
