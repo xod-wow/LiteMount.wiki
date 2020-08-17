@@ -22,8 +22,7 @@ Hold SHIFT to force a non-flying mount.
 Press key while moving to force travel form, ghost wolf or other
 instant-cast mounts.
 
-Jump out of water and press key within 1s to fly/float instead of
-swimming.
+Jump out of water and press key within 1s to summon a flying/running mount instead of a swimming mount.
 
  
 ## Supporting LiteMount
@@ -96,8 +95,7 @@ dismount you, exit vehicles, or cast Travel Form or Ghost Wolf.
  
 ## Getting Out of Water
 
-Jump out of the water and activate LiteMount within one second to fly,
-float or run away.
+Jump out of the water and activate LiteMount within one second to fly or run away.
 
  
 ## For Druids
