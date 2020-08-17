@@ -42,11 +42,18 @@ Otherwise, please continue to enjoy LiteMount for free and just have fun playing
 LiteMount supports all languages. Please help with translations using
 the [CurseForge localization tool](https://www.curseforge.com/wow/addons/litemount/localization).
 
- 
+## Priorities
+
+LiteMount has 4 priorities that you can set for each mount:
+
+* 0 - disabled, LiteMount will never activate a mount with priority 0
+* 1 - normal
+* 2 - more often (about 2 times more likely than priority 1)
+* 3 - a lot more often (about 6 times more likely than priority 1)
+
 ## Profiles
 
-LiteMount supports profiles, accessed via the button on the top-right
-of most of the settings pages.
+LiteMount supports profiles, accessed via the button on the top-right of most of the settings pages.
 
 The following settings are per-profile:
 
