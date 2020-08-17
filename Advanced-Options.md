@@ -181,7 +181,7 @@ IF [instance:1]
 ENDIF
 ```
 
-## Conditionals
+## Conditions
 
 These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
