@@ -127,7 +127,7 @@ To report issues please use the
 ## Mount Selection
 
 For information on how LiteMount chooses mounts, see:
-[Mount Selection Priority](Mount-Selection-Priority)
+[Mount Selection Order](Mount-Selection-Order)
 
  
 ## Settings
