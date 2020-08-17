@@ -45,11 +45,11 @@ The format of a LiteMount action list is:
 
 - Each line is run in turn until one succeeds.
 - Lines beginning with # are comments and are ignored.
-- Each line contains an action, optionally a set of tests to restrict when the action is tried, and finally a set of action parameters.
+- Each line contains an action, optionally one or more tests to restrict when the action is tried, and finally a set of action parameters.
 - Each test is contained inside square brackets []
 - Tests are logically OR-ed; they are successful if ANY match.
 - Each test (inside []) is a set of conditions, separated by commas.
-- Conditionals are logically AND-ed; they are successful only if ALL match.
+- Conditions are logically AND-ed; they are successful only if ALL match.
 - An action is not attempted unless its tests match.
 
   
