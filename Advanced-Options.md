@@ -143,7 +143,7 @@ action if you want to run your own script line.
  
 ## Script SLASHCOMMAND
 
-Run a slash command exactly as if you had typed it into the chat box.
+Run a slash command exactly as if you had typed it into the chat box. You must include the entire line including the starting /.
 
 If you need to include commas or [macroconditions] in your script,
 quote the whole script line with "double quotes".
