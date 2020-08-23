@@ -8,7 +8,8 @@
 [Slash Commands](Slash-Commands)  
 [Reporting Issues](Reporting-Issues)  
 
-[Advanced Options](Advanced-Options)  
+[Advanced Options](Advanced-Options)
+[Different Keybinds](Different-Keybinds)
 [Class Specific Mounts](Class-Specific-Mounts)  
 [Map Specific Mounts](Map-Specific-Mounts)  
 [Single Type Action List](Single-Type-Action-List)  
