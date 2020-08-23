@@ -4,7 +4,7 @@ The simplest thing to do is add one Limit line as the very first line to restric
 
 Examples of the first lines you can add:
 
-Only choose a flying mount:
+## Only choose a flying mount:
 ```
 Limit FLY
 ```
