@@ -9,7 +9,7 @@ Warcraft. Some addon updates can only be detected when the game first starts.
 To report a bug:
 
 1. Open the LiteMount __Report Bug__ options panel.
-1. Select all of the text in the text box and copy it to the clipboard with ctrl-C or command-C.
+1. Select all of the text in the text box and copy it to the clipboard with ctrl-A ctrl-C (Windows) or command-A command-C (Mac).
 1. In your web browser, go to the
    [Curseforge Create Issue Page](https://www.curseforge.com/wow/addons/litemount/issues/create)
 1. Paste the copied text from the clipboard into the Description field (ctrl-V or command-V).
