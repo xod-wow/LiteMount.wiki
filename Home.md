@@ -32,7 +32,7 @@ Otherwise, please continue to enjoy LiteMount for free and have fun playing WoW.
  
 ## Localization
 
-LiteMount supports all languages. Please help with translations using
+LiteMount supports all the languages that WoW supports. Please help with translations using
 the [CurseForge localization tool](https://www.curseforge.com/wow/addons/litemount/localization).
 
 ## Reporting Issues
