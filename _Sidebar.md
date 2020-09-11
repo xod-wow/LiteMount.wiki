@@ -11,6 +11,9 @@ How to Use
 * [Unavailable Macro](Unavailable-Macro)
 * [Tips](Tips)
 
+Settings
+* [Settings](Settings)
+
 Advanced Use
 * [Advanced Options](Advanced-Options)
 * [Different Keybinds](Different-Keybinds)
