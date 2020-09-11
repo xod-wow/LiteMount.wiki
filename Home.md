@@ -10,21 +10,6 @@ LiteMount excludes flying mounts in areas where you can't fly.
 
 ![](images/Mounts-Settings.jpg)
 
-## How To Use
-
-Set key binding(s) for LiteMount in the WoW "Key Bindings" options,
-under the "AddOns" category
-
-Press key to mount/dismount on a location-appropriate mount.
-
-Hold SHIFT to force a non-flying mount.
-
-Press key while moving to force travel form, ghost wolf or other
-instant-cast mounts.
-
-Jump out of water and press key within 1s to summon a flying/running mount instead of a swimming mount.
-
- 
 ## Supporting LiteMount
 
 If you are a rich person and would like to support me, I would love you
@@ -40,85 +25,6 @@ Otherwise, please continue to enjoy LiteMount for free and just have fun playing
 
 LiteMount supports all languages. Please help with translations using
 the [CurseForge localization tool](https://www.curseforge.com/wow/addons/litemount/localization).
-
-## Priorities
-
-LiteMount has 4 priorities that you can set for each mount:
-
-* 0 - disabled, LiteMount will never activate a mount with priority 0
-* 1 - normal
-* 2 - more often (about 2 times more likely than priority 1)
-* 3 - a lot more often (about 6 times more likely than priority 1)
-
-## Profiles
-
-LiteMount supports profiles, accessed via the button on the top-right of most of the settings pages.
-
-The following settings are per-profile:
-
-- Extra mount flags (from the Advanced Options panel).
-- Changes to mount flags (from the Mounts panel).
-- Mount priorities.
-- Copy Target's Mount setting.
-- Automatically exclude newly added mounts setting.
-- Advanced action lists (for buttons 1-4).
-
-And these settings are per-character and not shared:
-
-- Unavailable macro.
-- Combat macro.
-- Debugging enabled.
-
- 
-## Action Bar Macro
-
-To create a LiteMount macro you can drop onto your action bar, type into
-the chat box: `/litemount macro`
-
-Once you have created the macro you can edit it if you wish, LiteMount
-will not change it unless you delete it and recreate it.
-
- 
-## Copying Target's Mount
- 
-If you have a player targeted, LiteMount will try to copy the mount
-they are currently using. You can turn this awesome feature off in
-the settings.
-
- 
-## In-Combat Actions
-
-LiteMount cannot mount in combat, due to restrictions Blizzard place
-on what AddOns can do. It has a default set of combat actions which can
-dismount you, exit vehicles, or cast Travel Form or Ghost Wolf.
-
- 
-## Getting Out of Water
-
-Jump out of the water and activate LiteMount within one second to fly or run away.
-
- 
-## For Druids
-
-Activate LiteMount while moving or jumping to activate Travel Form.
-
-Go into the settings and set the unavailable macro to:
-```
-/cast Cat Form(Shapeshift)`
-```
-and the combat macro to
-```
-/cast [indoors,swimming][outdoors] Travel Form(Shapeshift); [indoors] Cat Form(Shapeshift)
-```
-
-## For Shamans
-
-Activate LiteMount while moving or jumping to activate Ghost Wolf.
-
-Go into the settings and set the unavailable macro to
-```
-/cast Ghost Wolf
-```
 
 ## Reporting Issues
 
