@@ -1,6 +1,7 @@
 [LiteMount Wiki](Home)  
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/litemount)
 
+[How to Use](How-To-Use)  
 [Settings](Settings)  
 [Mount Selection Order](Mount-Selection-Order)  
 [Macro Settings](Macro-Settings)  
