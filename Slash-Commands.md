@@ -1,5 +1,6 @@
 
 
+| Command              | Explanation              |
 | ---                  | ---                      |
 | `/litemount`         | Show the options panel.  |
 
