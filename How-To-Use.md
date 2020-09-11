@@ -1,5 +1,7 @@
 ## Getting Started
 
+![](images/Keybindings.jpg)
+
 1. Open the WoW "Key Bindings" settings.
 1. Find the LiteMount key bindings under the "AddOns" category.
 1. Bind a key to "LiteMount key binding 1" (don't worry about the other three).
@@ -26,14 +28,14 @@ Once you have created the macro you can edit it if you wish, LiteMount will not 
 
 ## Priorities
 
+![](images/Priority.jpg)
+
 LiteMount has four priorities that you can set for each mount:
 
 * 0 - disabled, LiteMount will never summon a mount with priority 0
 * 1 - normal
 * 2 - more often (about 2 times more likely than priority 1)
 * 3 - a lot more often (about 6 times more likely than priority 1)
-
-![](images/Priority.jpg)
 
 To set mount priorities:
 
@@ -46,9 +48,9 @@ You can also use the search box and filter menu to limit the mounts displayed, a
 
 ## Profiles
 
-LiteMount supports profiles – separate configurations that are independent and can be switched between.
-
 ![](images/Profile-Dropdown.jpg)
+
+LiteMount supports profiles – separate configurations that are independent and can be switched between.
 
 Profiles are accessed from the profile drop-down menu, which is at the top-right of most of the LiteMount settings panels. From this menu you can choose the profile for this character, as well as create and delete profiles.
 
