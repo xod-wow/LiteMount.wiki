@@ -79,7 +79,7 @@ It has a default set of combat actions will dismount you, exit vehicles, or cast
 
 If you know how to write WoW macros, you can change the actions that will be run in combat. To do so:
 
-1. Open the LiteMount options to the __Combat Macro__ panel.
+1. Open the LiteMount options to the __Macro : Combat__ panel.
 1. Tick the "Enable" box.
 1. Type your new macro into the text box provided.
 
@@ -94,5 +94,5 @@ This might be because you can't mount in the current location, or because you ar
 
 If you know how to write WoW macros, you can instead get LiteMount to run your own actions when nothing else is available. To do so:
 
-1. Open the LiteMount options to the __Unavailable Macro__ panel.
+1. Open the LiteMount options to the __Macro : Unavailable__ panel.
 1. Type your new macro into the text box provided.
