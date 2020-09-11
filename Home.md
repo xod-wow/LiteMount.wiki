@@ -1,6 +1,6 @@
 Customizable random mount summoning, since 2011.
 
-* [Download](https://www.curseforge.com/wow/addons/litemount)
+* [Download from CurseForge](https://www.curseforge.com/wow/addons/litemount)
 * [How to Use LiteMount](How-To-Use)
 
 LiteMount supports journal mounts, Travel Form, Ghost Wolf, Running
