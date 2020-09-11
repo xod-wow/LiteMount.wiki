@@ -2,14 +2,14 @@
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/litemount)
 
 How to Use
-* [Getting Started](Getting-Started)
-* [Priorities](Priorities)
-* [Profiles](Profiles)
-* [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
-* [Copying Target's Mount](Copying-Targets-Mount)
-* [In-Combat Actions](In-Combat-Actions)
-* [Unavailable Macro](Unavailable-Macro)
-* [Tips](Tips)
+[Getting Started](Getting-Started)  
+[Priorities](Priorities)  
+[Profiles](Profiles)  
+[Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)  
+[Copying Target's Mount](Copying-Targets-Mount)  
+[In-Combat Actions](In-Combat-Actions)  
+[Unavailable Macro](Unavailable-Macro)  
+[Tips](Tips)  
 
 
 [Advanced Options](Advanced-Options)  
