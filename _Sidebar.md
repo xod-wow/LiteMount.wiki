@@ -6,12 +6,12 @@
 [Tips](Tips)  
 [Mount Selection Order](Mount-Selection-Order)  
 [Macro Settings](Macro-Settings)  
-[LiteMount in Your Macros](LiteMount-in-Your-Macros)  
 [Slash Commands](Slash-Commands)  
 [Reporting a Bug](Report-Bug)  
 
 [Advanced Options](Advanced-Options)  
 [Different Keybinds](Different-Keybinds)  
+[LiteMount in Your Macros](LiteMount-in-Your-Macros)  
 [Class Specific Mounts](Class-Specific-Mounts)  
 [Map Specific Mounts](Map-Specific-Mounts)  
 [Single Type Action List](Single-Type-Action-List)  
