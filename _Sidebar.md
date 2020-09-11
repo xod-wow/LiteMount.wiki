@@ -1,4 +1,4 @@
-[LiteMount Wiki](Home)  
+[LiteMount Wiki Home](Home)  
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/litemount)
 
 How to Use
