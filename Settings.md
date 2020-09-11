@@ -1,12 +1,21 @@
 Open the LiteMount options panel from the Blizzard interface settings or by using the "/litemount" or "/lmt" chat commands.
 
-![](images/Mounts-Settings.jpg)
-
 ## General
+
+![](images/General.jpg)
+
+On the __General__ options panel you can set:
+
+1. Whether or not LiteMount should try to copy the mount of your target.
+1. Whether new mounts Blizzard adds to the game start out with priority 0 (disabled) or priority 1 (normal).
+1. How long to keep using the same random mount before selecting a new one.
+1. Whether to print debugging output to the chat window (this is really only useful for me).
 
 ## Mounts
 
-From the __Mounts__ panel you can see a scroll-able list of all your mounts, and whether they are flagged for use in various situations.
+![](images/Mounts-Settings.jpg)
+
+From the __Mounts__ options panel you can see a scroll-able list of all your mounts, and whether they are flagged for use in various situations.
 
 You can filter the list of mounts by using the drop-down menu and search box at the top of the panel.
 
@@ -29,3 +38,23 @@ Setting the LiteMount flags does not change what the mount can do, only when Lit
 If you get confused click the "Defaults" button and then "Just this addon" from the dialog box that pops up to reset LiteMount's options.
 
 The mount settings are stored in a profile, which is selectable per-character. Use the drop-down menu at the top right of the mounts list panel to select a profile, and to create and delete profiles.
+
+## Macro : Unavailable
+
+![](images/Macro-Unavailable.jpg)
+
+Here you can set a macro that LiteMount will run out-of-combat if it can't find a usable mount.
+
+## Macro : Combat
+
+![](images/Macro-Combat.jpg)
+
+Here you can set and enable a macro that LiteMount will run if activated while you are in combat.
+
+## Advanced Options
+
+See: [Advanced Options](Advanced-Options)
+
+## Report Bug
+
+See: [Report a Bug](Report-Bug)
