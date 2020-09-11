@@ -86,4 +86,5 @@ anyone with the necessary ability to take over maintenance of the addon.
 
 LiteMount is released under the terms of the GNU General Public License,
 which means anyone can take it and do whatever they want with it, as
-long as they too release their code under the same terms.
+long as they don't claim they wrote it and they too release their code
+under the same terms.
