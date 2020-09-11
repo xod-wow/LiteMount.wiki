@@ -10,6 +10,7 @@ How to Use LiteMount
 * [Copying Target's Mount](Copying-Targets-Mount)
 * [In-Combat Actions](In-Combat-Actions)
 * [Unavailable Macro](Unavailable-Macro)
+* [Report a Bug](Report-Bug)
 
 LiteMount supports journal mounts, Travel Form, Ghost Wolf, Running
 Wild, Tarecgosa, Moonfang, Flying Broom, Vash'jir Seahorse, Telaari
