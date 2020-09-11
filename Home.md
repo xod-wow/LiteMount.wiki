@@ -29,9 +29,8 @@ the [CurseForge localization tool](https://www.curseforge.com/wow/addons/litemou
 
 ## Reporting Issues
 
-To report issues please use the 
-[CurseForge issue tracker](https://www.curseforge.com/wow/addons/litemount/issues)
-
+To report issues please see:
+[Reporting a Bug](https://github.com/xod-wow/LiteMount/wiki/Report-Bug)
 
 ## Mount Selection
 
