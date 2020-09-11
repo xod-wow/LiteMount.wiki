@@ -1,3 +1,5 @@
+# LiteMount
+
 Customizable random mount summoning in World of Warcraft, since 2011.
 
 * [Download from CurseForge](https://www.curseforge.com/wow/addons/litemount)
