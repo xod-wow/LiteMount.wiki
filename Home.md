@@ -19,7 +19,7 @@ missing [here](https://simplearmory.com/#/us/nagrand/xodiv/collectable/mounts) (
 buy a mount I am missing from the __US region__ shop and send it to me
 during checkout to my email address <mib@post.com>.
 
-Otherwise, please continue to enjoy LiteMount for free and just have fun playing WoW.
+Otherwise, please continue to enjoy LiteMount for free and have fun playing WoW.
 
  
 ## Localization
