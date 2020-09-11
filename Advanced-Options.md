@@ -17,7 +17,6 @@ This is the default action list from LiteMount 9.0.1:
 # Slow Fall, Levitate, Zen Flight, Glide
 Spell [falling] 130, 1706, 125883, 131347
 LeaveVehicle
-CancelForm
 Dismount
 CopyTargetsMount
 # Swimming mount to fly in Nazjatar with Budding Deepcoral
