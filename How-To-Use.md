@@ -1,5 +1,3 @@
-# How To Use
-
 ## Getting Started
 
 1. Open the WoW "Key Bindings" settings.
