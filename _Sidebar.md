@@ -17,6 +17,7 @@ Settings
 Advanced Use
 * [Advanced Options](Advanced-Options)
 * [Different Keybinds](Different-Keybinds)
+* [Slash Commands](Slash-Commands)
 * [LiteMount in Your Macros](LiteMount-in-Your-Macros)
 * [Class Specific Mounts](Class-Specific-Mounts)
 * [Map Specific Mounts](Map-Specific-Mounts)
