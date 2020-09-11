@@ -4,6 +4,7 @@ Customizable random mount summoning, since 2011.
 * How to Use LiteMount
   * [Getting Started](Getting-Started)
   * [Priorities](Priorities)
+  * [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
 
 LiteMount supports journal mounts, Travel Form, Ghost Wolf, Running
 Wild, Tarecgosa, Moonfang, Flying Broom, Vash'jir Seahorse, Telaari
