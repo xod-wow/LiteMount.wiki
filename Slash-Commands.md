@@ -4,7 +4,7 @@
 | ---                                 | ---                      |
 | `/litemount`                        | Show the options panel.  |
 | `/litemount help`                   | Print a help message.    |
-| `/litemount macro`                  | Create and pick up a macro to trigger LiteMount,  so you can drop it onto an action button.  |
+| `/litemount macro`                  | Create and pick up a macro to trigger LiteMount,<br/>so you can drop it onto an action button.  |
 | `/litemount priority <n>`           | Set the priority (0-3) of the mount you are currently riding.  |
 | `/litemount mounts <text>`          | List mounts matching text.  |
 | `/litemount maps <text>`            | List maps containing some text.  |
