@@ -54,7 +54,6 @@ The format of a LiteMount action list is:
   
 ## Actions
 
-- `CancelForm`
 - `CopyTargetsMount`
 - `Dismount`
 - `Limit MOUNTS / Endlimit`
@@ -114,22 +113,15 @@ of mount that is best for the current situation (Swimming / Flying /
 Running) and choose a mount of that type from the filtered mounts.
 
  
-## CancelForm
-
-The CancelForm action attempts to cancel a mount-style shapeshift form
-(Travel Form, Flight Form, Ghost Wolf). It will only cancel forms that
-correspond to enabled mounts in the LiteMount settings.
-
-CancelForm will attempt to put you back in the form you were in before
-you activated LiteMount.
-
 ## CopyTargetsMount
 
 Attempts to copy the mount of your target.
 
 ## Dismount
 
-Dismount if mounted.
+Dismount if mounted. This includes canceling mount-like forms.
+
+For druids, if you are in Travel Form the Dismount action will attempt to put you back in the form you were most recently in.
 
 ## LeaveVehicle
 
