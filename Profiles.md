@@ -6,11 +6,11 @@ Profiles are accessed from the profile drop-down menu, which is at the top-right
 
 LiteMount remembers which profile each character has selected, and will use that profile each time you log in.
 
-# Export/Import
+## Export/Import
 
 You can also export and import profiles from the drop-down menu. This converts them to/from a compressed block of text that you can copy-and-paste. You can use this to save your profiles into a file as a backup, send them to other people, or load them into a different WoW account.
 
-# Settings not in profile
+## Settings not in profile
 
 Not all of the settings are saved in the profile. These settings are saved individually for each character:
 
