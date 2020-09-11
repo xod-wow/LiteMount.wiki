@@ -30,7 +30,7 @@ Once you have created the macro you can edit it if you wish, LiteMount will not 
 
 LiteMount has four priorities that you can set for each mount:
 
-* 0 - disabled, LiteMount will never activate a mount with priority 0
+* 0 - disabled, LiteMount will never summon a mount with priority 0
 * 1 - normal
 * 2 - more often (about 2 times more likely than priority 1)
 * 3 - a lot more often (about 6 times more likely than priority 1)
@@ -59,13 +59,19 @@ Not all of the settings are saved in the profile. These settings are saved indiv
 - Debugging enabled.
 
 
+## Copying Target's Mount
+ 
+If you have a player targeted, LiteMount will try to copy the mount
+they are currently using. If you don't like this feature, you can turn it off from LiteMount's __General__ settings panel.
+
+
 ## In-Combat Actions
 
 LiteMount cannot mount in combat, due to restrictions Blizzard place on what AddOns can do.
 
 It has a default set of combat actions will dismount you, exit vehicles, or cast Travel Form or Ghost Wolf.
 
-If you know how to write WoW macros, you can adjust the actions that will be run in combat. To do so:
+If you know how to write WoW macros, you can change the actions that will be run in combat. To do so:
 
 1. Open the LiteMount options to the __Combat Macro__ panel.
 1. Tick the "Enable" box.
@@ -83,12 +89,6 @@ If you know how to write WoW macros, you can instead get LiteMount to run your o
 1. Open the LiteMount options to the __Unavailable Macro__ panel.
 1. Type your new macro into the text box provided.
 
-
-## Copying Target's Mount
- 
-If you have a player targeted, LiteMount will try to copy the mount
-they are currently using. You can turn this awesome feature off in
-the settings.
 
  
 
