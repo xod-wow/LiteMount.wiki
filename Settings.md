@@ -1,5 +1,7 @@
 Open the LiteMount options panel from the Blizzard interface settings or by using the "/litemount" or "/lmt" chat commands.
 
+![](images/Settings-Mounts.jpg)
+
 From the **Mounts** sub-panel you can see a scroll-able list of all your mounts, and whether they are flagged for use in various situations.
 
 You can filter the list of mounts by using the drop-down menu and search box at the top of the panel.
