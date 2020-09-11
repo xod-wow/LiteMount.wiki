@@ -2,6 +2,8 @@ https://www.curseforge.com/wow/addons/litemount
 
 Customizable random mount summoning, since 2011.
 
+* [How to Use](How-To-Use)
+
 LiteMount supports journal mounts, Travel Form, Ghost Wolf, Running
 Wild, Tarecgosa, Moonfang, Flying Broom, Vash'jir Seahorse, Telaari
 Talbuk/Frostwolf War Wolf and other zone-specific mounts.
