@@ -15,7 +15,7 @@ While swimming, jump out of the water and press the key within 1 second to summo
 ## Putting LiteMount on your action bar
 
 If you prefer to activate LiteMount from an action bar button instead of the key binding, you can create
-a macro and drag it into an action bar button.
+a macro and drop it onto an action bar button.
 
 To create the LiteMount macro and "pick it up" ready to drop onto an action bar, type into the chat box:
 ```
