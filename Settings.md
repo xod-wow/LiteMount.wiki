@@ -13,7 +13,7 @@ On the __General__ options panel you can set:
 
 ## Mounts
 
-![](images/Mounts-Settings.jpg)
+![](images/Mounts.jpg)
 
 From the __Mounts__ options panel you can see a scroll-able list of all your mounts, and whether they are flagged for use in various situations.
 
