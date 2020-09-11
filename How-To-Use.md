@@ -65,6 +65,8 @@ Not all of the settings are saved in the profile. These settings are saved indiv
 
 ## Copying Target's Mount
  
+![](images/General.jpg)
+
 If you have a player targeted, LiteMount will try to copy the mount
 they are currently using. If you don't like this feature, you can turn it off from LiteMount's __General__ settings panel.
 
