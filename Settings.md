@@ -2,7 +2,11 @@ Open the LiteMount options panel from the Blizzard interface settings or by usin
 
 ![](images/Mounts-Settings.jpg)
 
-From the **Mounts** sub-panel you can see a scroll-able list of all your mounts, and whether they are flagged for use in various situations.
+## General
+
+## Mounts
+
+From the __Mounts__ panel you can see a scroll-able list of all your mounts, and whether they are flagged for use in various situations.
 
 You can filter the list of mounts by using the drop-down menu and search box at the top of the panel.
 
@@ -10,7 +14,13 @@ You can filter the list of mounts by using the drop-down menu and search box at 
 1. Set the priority for all of the currently displayed mounts with the arrows in the header row.
 1. Set the flags using the check boxes on the right side.
 
-You can individually toggle these default flags, as well as any you define yourself using the Advanced Options: SWIM, FLY, RUN, WALK, FAVORITES.
+You can individually toggle these default flags, as well as any you define yourself using the Advanced Options:
+
+* SWIM
+* FLY
+* RUN
+* WALK
+* FAVORITES
 
 A flag you have changed from the default will have a red background on the checkbox.
 
