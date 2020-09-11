@@ -1,6 +1,6 @@
 
 
-
+| ---                  | ---                      |
 | `/litemount`         | Show the options panel.  |
 
 To print a help message:
