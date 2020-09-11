@@ -33,6 +33,8 @@ LiteMount has four priorities that you can set for each mount:
 * 2 - more often (about 2 times more likely than priority 1)
 * 3 - a lot more often (about 6 times more likely than priority 1)
 
+![](images/Priority.jpg)
+
 To set mount priorities:
 
 1. Open the LiteMount settings, either from the WoW Interface Options or by typing `/litemount` into your chat window.
