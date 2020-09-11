@@ -22,10 +22,3 @@ To create the LiteMount macro and "pick it up" ready to drop onto an action bar,
 /litemount macro
 ```
 Once you have created the macro you can edit it if you wish (using the Blizzard macro settings accessed via `/macro`). LiteMount will not change the macro unless you delete it and recreate it.
-
-## Copying Target's Mount
- 
-![](images/General.jpg)
-
-If you have a player targeted, LiteMount will try to copy the mount
-they are currently using. If you don't like this feature, you can turn it off from LiteMount's __General__ settings panel.
