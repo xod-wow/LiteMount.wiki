@@ -2,6 +2,7 @@
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/litemount)
 
 How to Use
+
 [Getting Started](Getting-Started)  
 [Priorities](Priorities)  
 [Profiles](Profiles)  
