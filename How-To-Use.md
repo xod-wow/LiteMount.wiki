@@ -25,7 +25,6 @@ To create the LiteMount macro and "pick it up" ready to drop onto an action bar,
 ```
 Once you have created the macro you can edit it if you wish, LiteMount will not change it unless you delete it and recreate it.
 
-
 ## Priorities
 
 ![](images/Priority.jpg)
@@ -40,10 +39,19 @@ LiteMount has four priorities that you can set for each mount:
 To set mount priorities:
 
 1. Open the LiteMount settings, either from the WoW Interface Options or by typing `/litemount` into your chat window.
-1. Select the __Mounts__ settings panel.
+1. Select the __Mounts__ options panel.
 1. From the list of mounts, click the left and right arrows next to the mount name to set the priority for that mount.
 
 You can also use the search box and filter menu to limit the mounts displayed, and then click the left and right arrows in the heading bar to adjust the priority for all of the displayed mounts.
+
+## Using Flying Mounts as Ground Mounts
+
+If you want to use some of your flying mounts also as ground mounts:
+
+1. Open the LiteMount settings, either from the WoW Interface Options or by typing `/litemount` into your chat window.
+1. Select the  __Mounts__ options panel.
+1. Find the mount you want to enable for ground use.
+1. Check "Run" check box in the line for that mount.
 
 
 ## Profiles
