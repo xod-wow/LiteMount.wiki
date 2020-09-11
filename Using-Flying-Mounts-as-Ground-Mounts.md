@@ -1,3 +1,5 @@
+![](images/Mounts.jpg)
+
 If you want to use some of your flying mounts also as ground mounts:
 
 1. Open the LiteMount settings, either from the WoW Interface Options or by typing `/litemount` into your chat window.
