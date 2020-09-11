@@ -5,6 +5,7 @@ Customizable random mount summoning, since 2011.
 How to Use LiteMount
 * [Getting Started](Getting-Started)
 * [Priorities](Priorities)
+* [Profiles](Profiles)
 * [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
 * [In-Combat Actions](In-Combat-Actions)
 * [Unavailable Macro](Unavailable-Macro)
