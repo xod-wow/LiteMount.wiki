@@ -1,4 +1,4 @@
-Open the LiteMount options panel from the Blizzard interface settings or by using the "/litemount" or "/lmt" chat commands.
+Open the LiteMount options panel from the Blizzard interface settings or by using the `/litemount` or `/lmt` chat commands.
 
 ## General
 
