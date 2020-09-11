@@ -8,7 +8,7 @@
 [Macro Settings](Macro-Settings)  
 [LiteMount in Your Macros](LiteMount-in-Your-Macros)  
 [Slash Commands](Slash-Commands)  
-[Reporting a Bug](Reporting-Bug)  
+[Reporting a Bug](Report-Bug)  
 
 [Advanced Options](Advanced-Options)  
 [Different Keybinds](Different-Keybinds)  
