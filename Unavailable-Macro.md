@@ -1,0 +1,10 @@
+![](images/Macro-Unavailable.jpg)
+
+When you activate LiteMount and it can't find a usable mount, by default will display an error message, "You can't mount here."
+
+This might be because you can't mount in the current location, or because you are moving/falling and don't know any instant-cast mounts.
+
+If you know how to write WoW macros, you can instead get LiteMount to run your own actions when nothing else is available. To do so:
+
+1. Open the LiteMount options to the __Macro : Unavailable__ panel.
+1. Type your new macro into the text box provided.
