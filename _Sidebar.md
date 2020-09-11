@@ -14,6 +14,9 @@ How to Use
 Settings
 * [Settings](Settings)
 
+Reporting a Bug
+* [Reporting a Bug](https://github.com/xod-wow/LiteMount/wiki/Report-Bug)
+
 Advanced Use
 * [Advanced Options](Advanced-Options)
 * [Different Keybinds](Different-Keybinds)
