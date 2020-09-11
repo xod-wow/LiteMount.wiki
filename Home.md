@@ -7,6 +7,7 @@ How to Use LiteMount
 * [Priorities](Priorities)
 * [Profiles](Profiles)
 * [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
+* [Copying Target's Mount](Copying-Targets-Mount)
 * [In-Combat Actions](In-Combat-Actions)
 * [Unavailable Macro](Unavailable-Macro)
 
