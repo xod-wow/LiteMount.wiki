@@ -3,6 +3,7 @@
 
 [How to Use](How-To-Use)  
 [Settings](Settings)  
+[Tips](Tips)  
 [Mount Selection Order](Mount-Selection-Order)  
 [Macro Settings](Macro-Settings)  
 [LiteMount in Your Macros](LiteMount-in-Your-Macros)  
