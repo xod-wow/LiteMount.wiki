@@ -1,8 +1,8 @@
-![](images/Macro-Combat.jpg)
-
 LiteMount cannot mount in combat, due to restrictions Blizzard place on what AddOns can do.
 
 It has a default set of combat actions will dismount you, exit vehicles, or cast Travel Form or Ghost Wolf.
+
+![](images/Macro-Combat.jpg)
 
 If you know how to write WoW macros, you can change the actions that will be run in combat. To do so:
 
