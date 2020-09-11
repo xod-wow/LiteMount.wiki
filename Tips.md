@@ -1,5 +1,3 @@
-# Tips
-
 ## Getting Out of Water
 
 Jump out of the water and activate LiteMount within one second to fly or run away.
