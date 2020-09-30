@@ -17,7 +17,7 @@ LiteMount supports journal mounts, Travel Form, Ghost Wolf, Running
 Wild, Tarecgosa, Moonfang, Flying Broom, Vash'jir Seahorse, Telaari
 Talbuk/Frostwolf War Wolf and other zone-specific mounts.
 
-By default, LiteMount excludes flying mounts in areas where you can't fly. You can override this per-mount, see [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts).
+By default, LiteMount excludes flying mounts in areas where you can't fly.
 
 ## Screenshot
 
