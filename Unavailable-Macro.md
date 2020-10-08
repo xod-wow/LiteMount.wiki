@@ -7,4 +7,4 @@ This might be because you can't mount in the current location, or because you ar
 If you know how to write WoW macros, you can instead get LiteMount to run your own actions when nothing else is available. To do so:
 
 1. Open the LiteMount options to the __Macro : Unavailable__ panel.
-1. Type your new macro into the text box provided.
+1. Type your new macro into the text box.
