@@ -1,4 +1,4 @@
-When you activate LiteMount and it can't find a usable mount, by default will display an error message, "You can't mount here."
+When you activate LiteMount and it can't find a usable mount, by default it will display the error message, "You can't mount here."
 
 This might be because you can't mount in the current location, or because you are moving/falling and don't know any instant-cast mounts.
 
