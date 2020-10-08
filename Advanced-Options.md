@@ -54,6 +54,8 @@ The format of a LiteMount action list is:
   
 ## Actions
 
+- `Buff SPELLS
+- `CancelAura SPELLS`
 - `CopyTargetsMount`
 - `Dismount`
 - `Limit MOUNTS / Endlimit`
@@ -112,7 +114,15 @@ The SmartMount action is location-aware. It will look for the type
 of mount that is best for the current situation (Swimming / Flying /
 Running) and choose a mount of that type from the filtered mounts.
 
- 
+
+## CancelAura SPELLS
+
+The SPELLS parameter is a comma-separated list of buff names or buff spell
+IDs to cancel. CancelAura will only cancel spells that you are able to reapply,
+meaning it won't (for example) cancel someone else's Slow Fall if you aren't a
+mage.
+
+
 ## CopyTargetsMount
 
 Attempts to copy the mount of your target.
@@ -146,7 +156,7 @@ processing, even if it does nothing.
 
 The SPELLS parameter is a comma-separated list of spell names or spell
 IDs to cast. If you need to include commas in your spell names, quote them
-with "double quotes". The first one that is known and usable is cast..
+with "double quotes". The first one that is known and usable is cast.
 
 ## Stop
 
