@@ -29,7 +29,6 @@ You can individually toggle these default flags, as well as any you define yours
 * FLY
 * RUN
 * WALK
-* FAVORITES
 
 A flag you have changed from the default will have a red background on the checkbox.
 
