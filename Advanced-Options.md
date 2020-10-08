@@ -119,7 +119,7 @@ Running) and choose a mount of that type from the filtered mounts.
 
 The SPELLS parameter is a comma-separated list of buff names or buff spell
 IDs to cancel. CancelAura will only cancel spells that you are able to reapply,
-meaning it won't (for example) cancel someone else's Slow Fall if you aren't a
+meaning it won't (for example) cancel Slow Fall someone else cast on you if you aren't a
 mage.
 
 
