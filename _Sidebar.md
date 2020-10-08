@@ -19,7 +19,7 @@ Reporting a Bug
 
 FAQs:
 * [Cat Form (Druids)](Cat-Form-(Druids))
-* [Dragonwrath, Tarecgosa's Rest](Dragonwrath,-Tarecgosa's-Rest)
+* [Tarecgosa's Visage](Dragonwrath,-Tarecgosa's-Rest)
 
 Advanced Use
 * [Advanced Options](Advanced-Options)
