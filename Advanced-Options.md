@@ -188,7 +188,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | Condition                         | Description                                           |
 | ---                               | ---                                                   |
 | achievement:\<achievementID>      | player has completed achievement                      |
-| aura:\<spellID>                   | buff or debuff spellID is on unit, default player     |
+| aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player     |
 | breathbar                         | player has the breath bar from being underwater       |
 | canexitvehicle                    |                                                       |
 | channeling                        | unit is channeling a spell, default player            |
