@@ -54,7 +54,7 @@ The format of a LiteMount action list is:
   
 ## Actions
 
-- `Buff SPELLS
+- `Buff SPELLS`
 - `CancelAura SPELLS`
 - `CopyTargetsMount`
 - `Dismount`
