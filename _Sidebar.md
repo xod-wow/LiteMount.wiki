@@ -19,6 +19,7 @@ Reporting a Bug
 
 FAQs:
 * [Dragonwrath, Tarecgosa's Rest](Dragonwrath,-Tarecgosa's-Rest)
+* [Cat Form (Druids)](Cat-Form-(Druids))
 
 Advanced Use
 * [Advanced Options](Advanced-Options)
