@@ -11,7 +11,7 @@ To report a bug:
 1. Open the LiteMount __Report Bug__ options panel.
 1. Select all of the text in the text box and copy it to the clipboard with ctrl-A ctrl-C (Windows) or command-A command-C (Mac).
 1. In your web browser, go to the
-   [Curseforge Create Issue Page](https://www.curseforge.com/wow/addons/litemount/issues/create)
+   [Github Create Issue Page](https://github.com/xod-wow/LiteMount/issues/new)
 1. Paste the copied text from the clipboard into the Description field (ctrl-V or command-V).
 1. Answer the questions at the top of the text and give as much detail about the bug as you can.
 
