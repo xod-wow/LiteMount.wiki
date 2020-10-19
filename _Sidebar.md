@@ -19,7 +19,7 @@ Reporting a Bug
 
 FAQs:
 * [Cat Form (Druids)](Cat-Form-(Druids))
-* [Ghost-Wolf-(Shamans)](Ghost-Wolf-(Shamans))
+* [Ghost Wolf (Shamans)](Ghost-Wolf-(Shamans))
 * [Tarecgosa's Visage](Dragonwrath,-Tarecgosa's-Rest)
 
 Advanced Use
