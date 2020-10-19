@@ -19,6 +19,7 @@ Reporting a Bug
 
 FAQs:
 * [Cat Form (Druids)](Cat-Form-(Druids))
+* [Disabling Mounts)(Disabling-Mounts)
 * [Ghost Wolf (Shamans)](Ghost-Wolf-(Shamans))
 * [Tarecgosa's Visage](Dragonwrath,-Tarecgosa's-Rest)
 
