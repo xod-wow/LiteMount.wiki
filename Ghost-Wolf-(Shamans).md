@@ -2,7 +2,7 @@ LiteMount will activate Ghost Wolf as a mount if no faster mounts are usable, in
 
 It will not "dismount" Ghost Wolf. This is so you can mount a proper mount directly from Ghost Wolf form without having to activate LiteMount twice.
 
-If you want LiteMount to cancel Ghost Wolf form, you will need to set up the Unavailable Macro to do so, by setting it to or adding to it:
+If you want LiteMount to cancel Ghost Wolf form, set up the Unavailable Macro to do so, by setting it to or adding to it:
 
 ```
 /cancelform [form]
