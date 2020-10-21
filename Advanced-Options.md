@@ -227,6 +227,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | outdoors                          |                                                       |
 | party                             | unit is in our party, default target                  |
 | pet                               | unit has a pet, default player                        |
+| playermodel:\<modelFileID>        | player 3D model uses given file ID. "/litemount playermodel" to show current.  |
 | pet:\<petName>                    | unit has pet with specified name                      |
 | pet:\<petFamily>                  | See [UnitCreatureFamily](https://wow.gamepedia.com/API_UnitCreatureFamily)  |
 | profession:\<id or name>          | Player has specified profession                       |
