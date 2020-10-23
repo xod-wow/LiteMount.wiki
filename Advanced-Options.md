@@ -243,7 +243,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | sex:\<n>                          | 2 = male, 3 = female                                  |
 | shapeshift                        | player is shapeshifted                                |
 | spec:\<specNum>                   | 1/2/3/4                                               |
-| spec:\<specID>                    | See [SpecializationID](http://wowwiki.wikia.com/wiki/SpecializationID)  |
+| spec:\<specID>                    | See [SpecializationID](https://wow.gamepedia.com/SpecializationID)  |
 | spec:\<specRole>                  | DAMAGER/HEALER/TANK                                   |
 | stealthed                         | player is stealthed                                   |
 | submerged                         | in water, not floating                                |
@@ -271,7 +271,7 @@ as listed, including the curly brackets.
 - {RACE\_L} - localized
 - {ROLE} current spec's game role; one of DAMAGER, TANK, HEALER
 - {SPEC} current spec's number within your class (1/2/3 etc).
-- {SPECID} the global spec ID of the players class+spec. See http://wowwiki.wikia.com/wiki/SpecializationID
+- {SPECID} the global spec ID of the players class+spec. See https://wow.gamepedia.com/SpecializationID
 
  
 ## Randomness
