@@ -22,6 +22,7 @@ FAQs:
 * [Disabling Mounts](Disabling-Mounts)
 * [Ghost Wolf (Shamans)](Ghost-Wolf-(Shamans))
 * [Tarecgosa's Visage](Dragonwrath,-Tarecgosa's-Rest)
+* [Passenger Mounts](Passenger-Mounts-When-Grouped)
 
 Advanced Use
 * [Advanced Options](Advanced-Options)
