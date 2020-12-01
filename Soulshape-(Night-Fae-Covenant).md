@@ -12,6 +12,8 @@ and if you want in-combat use, your Combat Macro to:
 /cast Soulshape
 ```
 
-See [Unavailable Macro](https://github.com/xod-wow/LiteMount/wiki/Unavailable-Macro) and
-See [Combat Macro](https://github.com/xod-wow/LiteMount/wiki/Combat-Macro)
+See
+[Unavailable Macro](https://github.com/xod-wow/LiteMount/wiki/Unavailable-Macro)
+and
+[Combat Macro](https://github.com/xod-wow/LiteMount/wiki/Combat-Macro)
 for information on how to modify them.
