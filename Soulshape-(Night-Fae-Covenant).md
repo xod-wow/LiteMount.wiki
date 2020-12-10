@@ -3,8 +3,12 @@ To have LiteMount activate Soulshape and Flicker (the Soulshape blink), set your
 ```
 /cast Soulshape
 ```
+or, if you only want to use Soulshape in rest areas where it has no time restriction:
+```
+/cast [resting] Soulshape
+```
 
-and if you want in-combat use, your Combat Macro to:
+And if you want in-combat use, your Combat Macro to:
 
 ```
 /dismount [mounted]
