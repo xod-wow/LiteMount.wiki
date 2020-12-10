@@ -232,6 +232,11 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | pet:\<petFamily>                  | See [UnitCreatureFamily](https://wow.gamepedia.com/API_UnitCreatureFamily)  |
 | profession:\<id or name>          | Player has specified profession                       |
 | pvp                               | unit is pvp flagged, default player                   |
+| pvp:arena                         | Current zone is a PVP arena                           |
+| pvp:contested                     | Current zone is PVP contested                         |
+| pvp:friendly                      | Current zone is PVP friendly                          |
+| pvp:hostile                       | Current zone is PVP hostile                           |
+| pvp:sanctuary                     | Current zone is PVP sanctuary                         |
 | qfc:\<questid>                    | IsQuestFlaggedCompleted                               |
 | race:\<raceName>                  | any return value from UnitRace(unit), default player  |
 | raid                              | unit is in our raid, default "target"                 |
