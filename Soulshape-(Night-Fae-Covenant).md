@@ -24,7 +24,7 @@ for information on how to modify them.
 
 ## Soulshape in Action Lists
 
-If you are comfortable with editing the LiteMount action lists under "Advanced Options", you can get the same effect by adding as the second last line (just before `Macro`:
+If you are comfortable with editing the LiteMount action lists under "Advanced Options", you can get the same effect by adding as the second last line (just before `Macro`):
 
 ```
 Spell Soulshape, Flicker
