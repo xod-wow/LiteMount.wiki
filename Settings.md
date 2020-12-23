@@ -8,6 +8,7 @@ On the __General__ options panel you can set:
 
 1. Whether or not LiteMount should try to copy the mount of your target.
 1. Whether new mounts Blizzard adds to the game start out with priority 0 (disabled) or priority 1 (normal).
+1. Whether to exclude instant-cast mounts if you aren't moving.
 1. How long to keep using the same random mount before selecting a new one.
 1. Whether to print debugging output to the chat window (this is really only useful for me).
 
