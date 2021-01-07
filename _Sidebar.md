@@ -21,9 +21,9 @@ FAQs:
 * [Cat Form (Druids)](Cat-Form-(Druids))
 * [Disabling Mounts](Disabling-Mounts)
 * [Ghost Wolf (Shamans)](Ghost-Wolf-(Shamans))
+* [Passenger Mounts](Passenger-Mounts-When-Grouped)
 * [Soulshape (Night Fae Covenant)](Soulshape-(Night-Fae-Covenant))
 * [Tarecgosa's Visage](Dragonwrath,-Tarecgosa's-Rest)
-* [Passenger Mounts](Passenger-Mounts-When-Grouped)
 
 Advanced Use
 * [Advanced Options](Advanced-Options)
