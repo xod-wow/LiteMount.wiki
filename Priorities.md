@@ -2,12 +2,13 @@
 
 ![](images/Priority.jpg)
 
-LiteMount has four priorities that you can set for each mount:
+LiteMount has five priorities that you can set for each mount:
 
 * 0 - disabled, LiteMount will never summon a mount with priority 0
 * 1 - normal
 * 2 - more often (about 2 times more likely than priority 1)
 * 3 - a lot more often (about 6 times more likely than priority 1)
+* 4 - always, LiteMount will always summon a mount from this priority if one is usable
 
 To set mount priorities:
 
