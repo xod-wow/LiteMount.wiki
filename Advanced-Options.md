@@ -84,6 +84,8 @@ The selection mt:\<n\> matches mounts with mountType \<n\>.
 
 The selection id:\<n\> matches exactly the one mount with mountID \<n\>
 
+The selection family:\<name> matches mounts with that family.
+
 All other selections are either an exact mount name, or a mount flag to
 match. The default set of mount flags actions is:
 
@@ -193,6 +195,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | canexitvehicle                    |                                                       |
 | channeling                        | unit is channeling a spell, default player            |
 | class:\<classname>                | any return from UnitClass(unit), default player       |
+| covenant:\<id or name>            | player is a member of covenant                        |
 | dead                              | unit is dead, default player                          |
 | difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
@@ -220,6 +223,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | jump                              | jumped in the last 2 seconds                          |
 | map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path  |
 | map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
+| maw                               | in The Maw (Shadowlands) zone                         |
 | mod or mod:\<alt\|ctrl\|shift>    | [mod:alt/ctrl] works if either are held               |
 | mounted                           |                                                       |
 | moving                            |                                                       |
