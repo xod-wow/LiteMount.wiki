@@ -211,6 +211,8 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | floating                          | on the water surface, based on jumping out            |
 | flyable                           | flyable area, better than the blizzard macro version  |
 | flying                            | currently flying (on a flying mount)                  |
+| form                              | In a shapeshift form                                  |
+| form:slow                         | Slow druid Travel Form from being cast in combat      |
 | form:\<formID>                    | see [GetShapeshiftForm](https://wow.gamepedia.com/API_GetShapeshiftForm)  |
 | group _or_ group:party            | player is in a party group                            |
 | group:raid                        | player is in a raid group                             |
