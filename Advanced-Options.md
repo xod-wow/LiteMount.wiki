@@ -206,7 +206,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | extra                             | player has extra action button                        |
 | extra:\<spellID>                  | player has extra action button with given spell       |
 | faction:Horde or faction:Alliance |                                                       |
-| falling                           | falling for more than 1 second                        |
+| falling                           | falling for more than 0.5 seconds                     |
 | false                             |                                                       |
 | floating                          | on the water surface, based on jumping out            |
 | flyable                           | flyable area, better than the blizzard macro version  |
