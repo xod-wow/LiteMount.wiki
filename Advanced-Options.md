@@ -57,7 +57,7 @@ The format of a LiteMount action list is:
 - `CancelAura SPELLS`
 - `CopyTargetsMount`
 - `Dismount`
-- `Limit MOUNTS / Endlimit`
+- `Limit LIMIT / Endlimit`
 - `LeaveVehicle`
 - `Macro`
 - `Mount MOUNTS`
@@ -71,7 +71,7 @@ The format of a LiteMount action list is:
  
 ## MOUNTS parameter
 
-The `Limit`, `Mount` and `SmartMount` actions take a MOUNTS parameter.
+The `Mount` and `SmartMount` actions take a MOUNTS parameter.
 
 The parameter is a comma separated list of mount selections, all of which
 must match ("AND") for a mount to be included. Selections may additionally be separated with /
@@ -97,11 +97,21 @@ match. The default set of mount flags actions is:
 
 You can create and assign your own additional mount flags.
 
+## LIMIT parameter
+
+The Limit action takes a LIMIT parameter, which is the same as a MOUNTS parameter except you can prefix it with + (plus) or - (minus)
+to add or remove mounts to the current limit, rather than replace it entirely.
  
 ## Limit / Endlimit
 
 The Limit action limits the set of mounts that will be considered by
 all later action list lines.
+
+Limits that being with + (plus) add the matching mounts to the considered set.
+
+Limits that begin with - (minus) remove the matching mounts to the considered set.
+
+All other limits replace the considered set with the matching mounts.
 
 The Endlimit action reverts the list of mounts to that prior to the most
 recent Limit action.
