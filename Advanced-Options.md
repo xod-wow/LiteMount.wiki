@@ -57,7 +57,7 @@ The format of a LiteMount action list is:
 - `CancelAura SPELLS`
 - `CopyTargetsMount`
 - `Dismount`
-- `Limit MOUNTS / Endlimit`
+- `Limit LIMITS / Endlimit`
 - `LeaveVehicle`
 - `Macro`
 - `Mount MOUNTS`
@@ -71,12 +71,14 @@ The format of a LiteMount action list is:
  
 ## MOUNTS parameter
 
-The `Limit`, `Mount` and `SmartMount` actions take a MOUNTS parameter.
+The `Mount` and `SmartMount` actions take a MOUNTS parameter.
 
 The parameter is a comma separated list of mount selections, all of which
 must match ("AND") for a mount to be included. Selections may additionally be separated with /
 (slash), which matches any of those conditions ("OR"). Selections may
 be negated with ~SELECTION.
+
+A selection that is the word `NONE` (in all capitals) never matches any mounts.
 
 A selection that is all numbers is an exact mount spell ID to match.
 
@@ -99,17 +101,19 @@ You can create and assign your own additional mount flags.
 
 ## Limit / Endlimit
 
-The Limit action limits the set of mounts that will be considered by
-all later action list lines.
+The Limit action limits the set of mounts that will be considered by all later action list lines.
 
-Limits that being with + (plus) add the matching mounts to the considered set.
+The beginning set of mounts is all mounts you know.
 
-Limits that begin with - (minus) remove the matching mounts to the considered set.
+Limits that begin with + (plus) add the matching mounts (from all mounts) to the considered set.
 
-All other limits replace the considered set with the matching mounts.
+Limits that begin with - (minus) remove the matching mounts from the considered set.
 
-The Endlimit action reverts the list of mounts to that prior to the most
-recent Limit action.
+Limits that begin with = (equals) replace the considered set completely.
+
+All other limits filter the considered set to those mounts who match the new selection as well.
+
+The Endlimit action reverts the list of mounts to that prior to the most recent Limit action.
 
  
 ## Mount vs SmartMount
