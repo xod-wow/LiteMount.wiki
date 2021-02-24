@@ -6,10 +6,11 @@ See also: http://wowwiki.wikia.com/wiki/SpecializationID
 
 1. In the "Advanced Options" panel, create a flag for the mounts (call it whatever you want).
 1. In the "Mounts" panel, flag the mounts you want.
-1. In the "Advanced Options" panel, add a line to the action list for the appropriate key binding like below.  
-   `SmartMount [spec:N] YOURFLAG`  
-   where N is either the index of the spec you want (1/2/3) which will apply to any class, or a SpecializationID
-   that is specific to a particular class.
+1. In the "Advanced Options" panel, add a line to the action list for the appropriate key binding like below.
+
+   `SmartMount [spec:NNN] YOURFLAG`
+
+   where NNN is either the class SpecializationID that is specific to a particular class.
 
 ## Option B:
 
