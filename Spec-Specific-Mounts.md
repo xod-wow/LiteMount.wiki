@@ -22,3 +22,6 @@ See also: http://wowwiki.wikia.com/wiki/SpecializationID
 
    Be sure to put it exactly like that. Don't replace the `{SPECID}` with a number.
 
+## Ignoring Mount Flags
+
+The SmartMount action will choose a mount based on the current location. If you are in a non-flying area, it will never choose a flying mount, for example. If you want to ignore the flags and always summon from that group, use `Mount` instead of `SmartMount`.
