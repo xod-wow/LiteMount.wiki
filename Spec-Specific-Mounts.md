@@ -11,7 +11,7 @@ See also: http://wowwiki.wikia.com/wiki/SpecializationID
    `SmartMount [spec:NNN] YOURFLAG`
 
    where NNN is either the class SpecializationID that is specific to a particular class. Or in the unlikely scenario that you
-   want to summon the mount for every spec 1 on every class, you can just use the 1/2/3/4 spec numbers.
+   want to summon the mount for every spec 1/2/3/4 on every class, you can just use the 1/2/3/4 spec numbers.
 
 ## Option B:
 
