@@ -17,5 +17,6 @@ See also: http://wowwiki.wikia.com/wiki/SpecializationID
 1. In the "Mounts" panel, flag the appropriate mounts with that flag.
 1. In the "Advanced Options" panel, add the following single line to the action list for the appropriate key binding:  
    `SmartMount SPEC_{SPECID}`
+
    Be sure to put it exactly like that. Don't replace anything with a number.
 
