@@ -20,5 +20,5 @@ See also: http://wowwiki.wikia.com/wiki/SpecializationID
 
    `SmartMount SPEC_{SPECID}`
 
-   Be sure to put it exactly like that. Don't replace anything with a number.
+   Be sure to put it exactly like that. Don't replace the `{SPECID}` with a number.
 
