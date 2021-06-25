@@ -20,4 +20,6 @@ Clicking on a rule will select it. The __Edit__ button will edit the selected ru
 
 ![](images/Rules-Edit.jpg)
 
-The __Add__ or __Edit__ options will bring up the Edit Rule window. Use the drop-down menus to select the condition type and argument for up to three conditions, and the action and argument. If all three conditions are _NONE_ the action is always applied.
+The __Add__ or __Edit__ options will bring up the Edit Rule window. Use the drop-down menus to select the condition type and argument for up to three conditions, and the action and argument. If all three conditions are _NONE_ the action is always applied. If the check box showing a red cross is ticked for a condition, that condition must not match (be false), otherwise the condition must match (be true).
+
+An explanation of the possible conditions and actions is below.
