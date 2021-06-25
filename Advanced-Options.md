@@ -7,7 +7,7 @@ four LiteMount key bindings.
 
 ## Example
 
-This is the default action list from LiteMount 9.0.1:
+This is the default action list from LiteMount 9.1.0:
 
 ```
 # Slow Fall, Levitate, Zen Flight, Glide, Flap
