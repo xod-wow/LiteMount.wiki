@@ -14,10 +14,10 @@ The __Rules__ panel shows the current list of rules for each key binding. To cha
 
 The list of rules shows the rules (if any) in the order they are evaluated. To change the order of rules use the up and down arrows on the right side of each rule to move that rule up or down one position.
 
-Each rule shows the conditions (up to three) on the left side, and the action on the right side. Conditions that must match are shown in green. Conditions that must not match are shown in red.
+Each rule shows the conditions (up to three) on the left side, and the action on the right side. Conditions that must match are shown in green. Conditions that must not match are shown in red. An explanation of each condition is at the end of this page.
 
 Clicking on a rule will select it. The __Edit__ button will edit the selected rule, the __Delete__ button will delete the selected rule, and the __Add__ button will add a new rule above the currently selected rule (or at the top if no rule is selected).
 
 ![](images/Rules-Edit.jpg)
 
-The __Add__ or __Edit__ options will bring up the Edit Rule window.
+The __Add__ or __Edit__ options will bring up the Edit Rule window. Use the drop-down menus to select the condition type and argument for up to three conditions, and the action and argument. If all three conditions are _NONE_ the action is always applied.
