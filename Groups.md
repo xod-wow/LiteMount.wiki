@@ -1,3 +1,11 @@
  ![](images/Groups.jpg)
 
-The __Groups__ panel allows you to create and manage named groups of mounts. These groups can be used in [Rules](Rules) and also in the [Advanced-Options](Advanced-Options).
+The _Groups_ panel allows you to create and manage named groups of mounts. These groups can be used in [Rules](Rules) and also in the [Advanced-Options](Advanced-Options).
+
+On the left is a list of your mount groups. Click on a group to select it, or on the "Add" button to create a new group.
+
+On the right is a list of mounts, with a check to indicate that they are a member of the currently selected group. By default all mounts are shown. Uncheck the "Show all mounts" option above the mount list to show only group mounts. You can also use the filter menu and search box to limit the displayed mounts.
+
+After selecting a group, check and uncheck mounts in the mounts list to add and remove them from the group.
+
+The __Delete__ button on the bottom right will delete the currently selected group.
