@@ -40,6 +40,7 @@ The format of a LiteMount action list is:
   
 ## Actions
 
+- `ApplyRules`
 - `CancelAura SPELLS`
 - `CopyTargetsMount`
 - `Dismount`
