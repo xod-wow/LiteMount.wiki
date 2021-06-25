@@ -105,9 +105,9 @@ The Endlimit action reverts the list of mounts to that prior to the most recent 
  
 ## Mount vs SmartMount
 
-The Mount action randomly chooses from all of the matching mounts.
+The Mount action randomly chooses from all of the matching mounts, ignoring priority.
 
-The SmartMount action is location-aware. It will look for the type
+The SmartMount action is location-aware and uses priority. It will look for the type
 of mount that is best for the current situation (Swimming / Flying /
 Running) and choose a mount of that type from the filtered mounts.
 
