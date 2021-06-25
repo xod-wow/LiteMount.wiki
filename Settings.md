@@ -1,5 +1,9 @@
 Open the LiteMount options panel from the Blizzard interface settings or by using the `/litemount` or `/lmt` chat commands.
 
+If you get confused click the "Defaults" button and then "These Settings" from the dialog box that pops up to reset the options for the panel you are viewing.
+
+Most settings are stored in a profile, which is selectable per-character. Use the drop-down menu at the top right of the settings panels to select a profile, and to create and delete profiles.
+
 ## General
 
 ![](images/General.jpg)
@@ -24,7 +28,7 @@ You can filter the list of mounts by using the drop-down menu and search box at 
 1. Set the priority for all of the currently displayed mounts with the arrows in the header row.
 1. Set the flags using the check boxes on the right side.
 
-You can individually toggle these default flags, as well as any you define yourself using the Advanced Options:
+You can individually toggle these flags:
 
 * SWIM
 * FLY
@@ -35,9 +39,17 @@ A flag you have changed from the default will have a red background on the check
 
 Setting the LiteMount flags does not change what the mount can do, only when LiteMount will try to summon it. If in doubt, leave the flags unchanged.
 
-If you get confused click the "Defaults" button and then "Just this addon" from the dialog box that pops up to reset LiteMount's options.
+## Macro : Rules
 
-The mount settings are stored in a profile, which is selectable per-character. Use the drop-down menu at the top right of the mounts list panel to select a profile, and to create and delete profiles.
+![](images/Rules.jpg)
+
+See: [Rules](Rules)
+
+## Macro : Groups
+
+![](images/Groups.jpg)
+
+See: [Groups](Groups)
 
 ## Macro : Unavailable
 
@@ -52,6 +64,8 @@ Here you can set a macro that LiteMount will run out-of-combat if it can't find 
 Here you can set and enable a macro that LiteMount will run if activated while you are in combat.
 
 ## Advanced Options
+
+![](images/Advanced.jpg)
 
 See: [Advanced Options](Advanced-Options)
 
