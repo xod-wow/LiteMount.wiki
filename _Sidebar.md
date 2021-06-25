@@ -33,5 +33,4 @@ Advanced Use
 * [Slash Commands](Slash-Commands)
 * [LiteMount in Your Macros](LiteMount-in-Your-Macros)
 * [Class Specific Mounts](Class-Specific-Mounts)
-* [Single Type Action List](Single-Type-Action-List)
 * [Spec Specific Mounts](Spec-Specific-Mounts)
