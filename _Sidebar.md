@@ -5,6 +5,8 @@ How to Use
 * [Getting Started](Getting-Started)
 * [Priorities](Priorities)
 * [Profiles](Profiles)
+* [Rules](Rules)
+* [Groups](Groups)
 * [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
 * [Copying Target's Mount](Copying-Targets-Mount)
 * [In-Combat Actions](In-Combat-Actions)
