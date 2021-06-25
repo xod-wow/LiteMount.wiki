@@ -1,13 +1,9 @@
+![](images/Advanced.jpg)
+
 The Advanced Options sub-panel in the LiteMount settings exposes some of
 the addon's internal workings to allow more advanced customization. You
 can see and edit the action lists that are associated with each of the
 four LiteMount key bindings.
-
-From this panel you can also add and delete your own mount flags (in
-addition to the default set of SWIM, FLY, RUN, WALK and FAVORITES).
-
-You can add these flags to mounts using the Mounts settings panel,
-and use them in action lists.
 
 ## Example
 
