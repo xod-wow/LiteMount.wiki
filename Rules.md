@@ -8,3 +8,12 @@ when that key is pressed. Rules are managed from the __Rules__ options panel.
 Each rule has up to three conditions, and one action. The rules are evaluated in order
 and for each rule if all its conditions match, its action is applied.
 
+## Managing Rules
+
+The __Rules__ panel shows the current list of rules for each key binding. To change key bindings, use the drop-down menu.
+
+The list of rules shows the rules (if any) in the order they are evaluated. To change the order of rules use the up and down arrows on the right side of each rule to move that rule up or down one position.
+
+Each rule shows the conditions (up to three) on the left side, and the action on the right side. Conditions that must match are shown in green. Conditions that must not match are shown in red.
+
+Clicking on a rule will select it. The __Edit__ button will edit the selected rule, the __Delete__ button will delete the selected rule, and the __Add__ button will add a new rule above the currently selected rule (or at the top if no rule is selected).
