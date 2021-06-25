@@ -17,3 +17,7 @@ The list of rules shows the rules (if any) in the order they are evaluated. To c
 Each rule shows the conditions (up to three) on the left side, and the action on the right side. Conditions that must match are shown in green. Conditions that must not match are shown in red.
 
 Clicking on a rule will select it. The __Edit__ button will edit the selected rule, the __Delete__ button will delete the selected rule, and the __Add__ button will add a new rule above the currently selected rule (or at the top if no rule is selected).
+
+![](images/Rules-Edit.jpg)
+
+The __Add__ or __Edit__ options will bring up the Edit Rule window.
