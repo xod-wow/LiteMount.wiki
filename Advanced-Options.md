@@ -10,24 +10,14 @@ four LiteMount key bindings.
 This is the default action list from LiteMount 9.0.1:
 
 ```
-# Slow Fall, Levitate, Zen Flight, Glide
-Spell [falling] 130, 1706, 125883, 131347
+# Slow Fall, Levitate, Zen Flight, Glide, Flap
+Spell [falling] 130, 1706, 125883, 131347, 164862
 LeaveVehicle
 Dismount
 CopyTargetsMount
-# Swimming mount to fly in Nazjatar with Budding Deepcoral
-Mount [map:1355,flyable,qfc:56766] mt:254
-# Vashj'ir seahorse is faster underwater there
-Mount [map:203,submerged] mt:232
-# AQ-only bugs in the raid zone
-Mount [instance:531] mt:241
-# Use Arcanist's Manasaber if it will disguise you
-IF [extra:202477][aura:202477]
-  Mount [nosubmerged] id:881
-END
-IF [mod:shift,flyable][mod:shift,waterwalking]
-  Limit RUN/WALK,~FLY
-END
+ApplyRules
+Limit [mod:shift,nosubmerged,flyable] RUN/WALK,~FLY
+Limit [mod:shift,submerged] -SWIM
 SmartMount
 Macro
 ```
@@ -120,6 +110,10 @@ The SmartMount action is location-aware. It will look for the type
 of mount that is best for the current situation (Swimming / Flying /
 Running) and choose a mount of that type from the filtered mounts.
 
+
+## Apply Rules
+
+Evaluate the rules from the [Rules](Rules) panel.
 
 ## CancelAura SPELLS
 
