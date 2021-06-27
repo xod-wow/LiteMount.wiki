@@ -12,7 +12,7 @@ and for each rule if all its conditions match, its action is applied.
 
 If no rules match, the default actions are:
 
-1. If SHIFT is held, exclude flying mounts or swimming mounts (if swimming)
+1. If SHIFT is held, exclude flying mounts (not swimming) or swimming mounts (if swimming)
 2. Summon a random mount of the best kind for the current situation, with priority.
 
 ## Managing rules
