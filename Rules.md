@@ -45,8 +45,12 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 ## Rule Actions
 
-- SmartMount
-- Mount
-- Limit
-- LimitExclude
-- LimitInclude
+| Action                  | Description                            |
+| ---                     | ---                                    |
+| SmartMount              | Randomly summon a mount of the best type for the current location, with priority.  |
+| Mount                   | Randomly summon a mount, ignoring priority. |
+| Limit                   | Limit the mounts chosen by all later rules and the default actions.  |
+| LimitExclude            | Remove mounts from those available to all later rules.  |
+| LimitInclude            | Add mounts to those available to all later rules.  |
+
+
