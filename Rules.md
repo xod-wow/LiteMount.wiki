@@ -45,8 +45,8 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 ## Rule Actions
 
-SmartMount
-Mount
-Limit
-LimitExclude
-LimitInclude
+- SmartMount
+- Mount
+- Limit
+- LimitExclude
+- LimitInclude
