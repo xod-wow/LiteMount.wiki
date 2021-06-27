@@ -17,7 +17,7 @@ If no rules match, the default actions are:
 
 ## Managing rules
 
-The __Rules__ panel shows the current list of rules for each key binding. To change key bindings, use the drop-down menu.
+The __Rules__ panel shows the current list of rules for each key binding. To view the rules for a different key binding, use the drop-down menu above the scrolling list.
 
 The list of rules shows the rules (if any) in the order they are evaluated. To change the order of rules use the up and down arrows on the right side of each rule to move that rule up or down one position.
 
