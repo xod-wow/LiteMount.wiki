@@ -35,11 +35,11 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Flyable area            | Current area allows flying             |
 | Party or Raid Group     | In a party or raid group               |
 | Map                     |   |
-| Modifier Key            |   |
+| Modifier Key            | Alt / Control / Shift or any modifier key is being held down  |
 | PvP                     | PvP flagged or in a PvP zone           |
 | Resting                 |   |
 | Sex                     | Female / Male                          |
-| Specialization          |   |
+| Specialization          | Current class talent specialization    |
 | Swimming                |   |
 
 
