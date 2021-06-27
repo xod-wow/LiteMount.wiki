@@ -28,17 +28,19 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 ## Rule Conditions
 
-Class
-Faction
-Flyable area
-Party or Raid Group
-Map
-Modifier Key
-PvP
-Resting
-Sex
-Specialization
-Swimming
+| Condition               | Argument     | Description                            |
+| ---                     | ---          | ---                                    |
+| Class
+| Faction
+| Flyable area
+| Party or Raid Group
+| Map
+| Modifier Key
+| PvP
+| Resting
+| Sex
+| Specialization
+| Swimming
 
 
 ## Rule Actions
