@@ -48,6 +48,7 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Sex                     | Female / Male                          |
 | Specialization          | Current class talent specialization    |
 | Swimming                |   |
+| _Advanced_              | A manually entered condition from the [Advanced Options](Advanced-Options) possibilities  |
 
 
 ## Rule Actions
