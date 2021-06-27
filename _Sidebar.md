@@ -32,5 +32,3 @@ Advanced Use
 * [Different Keybinds](Different-Keybinds)
 * [Slash Commands](Slash-Commands)
 * [LiteMount in Your Macros](LiteMount-in-Your-Macros)
-* [Class Specific Mounts](Class-Specific-Mounts)
-* [Spec Specific Mounts](Spec-Specific-Mounts)
