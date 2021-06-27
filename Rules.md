@@ -8,7 +8,14 @@ when that key is pressed. Rules are managed from the __Rules__ options panel.
 Each rule has up to three conditions, and one action. The rules are evaluated in order
 and for each rule if all its conditions match, its action is applied.
 
-## Managing Rules
+## If no rules match
+
+If no rules match, the default actions are:
+
+1. If SHIFT is held, exclude flying mounts or swimming mounts (if swimming)
+2. Summon a random mount of the best kind for the current situation, with priority.
+
+## Managing rules
 
 The __Rules__ panel shows the current list of rules for each key binding. To change key bindings, use the drop-down menu.
 
