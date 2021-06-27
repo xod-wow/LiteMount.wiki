@@ -53,4 +53,16 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Exclude Mounts          | Remove mounts from those available to all later rules.  |
 | Include Mounts          | Add mounts to those available to all later rules.  |
 
+### Action Argument
+
+The rule action argument allows you to specify which mounts you want to apply the action to:
+
+| Action argument         | Description  |
+| ---                     | ---  |
+| Mount                   | A single mount chosen from a list of all mounts  |
+| Type                    | All mounts of a particular Blizzard mount type   |
+| Family                  | All mounts of a particular mount family  |
+| Flag                    | All mounts matching one of the primary flags SWIM, FLY, RUN, WALK  |
+| Group                   | All mounts in a group defined in the [Groups](Groups) settings  |
+
 
