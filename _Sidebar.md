@@ -3,8 +3,8 @@
 
 How to Use
 * [Getting Started](Getting-Started)
-* [Priorities](Priorities)
 * [Profiles](Profiles)
+* [Priorities](Priorities)
 * [Rules](Rules)
 * [Groups](Groups)
 * [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
