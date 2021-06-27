@@ -28,19 +28,19 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 ## Rule Conditions
 
-| Condition               | Argument     | Description                            |
-| ---                     | ---          | ---                                    |
-| Class
-| Faction
-| Flyable area
-| Party or Raid Group
-| Map
-| Modifier Key
-| PvP
-| Resting
-| Sex
-| Specialization
-| Swimming
+| Condition               | Description                            |
+| ---                     | ---                                    |
+| Class                   | Player class                           |
+| Faction                 | Player faction                         |
+| Flyable area            | Current area allows flying             |
+| Party or Raid Group     | In a party or raid group               |
+| Map                     |   |
+| Modifier Key            |   |
+| PvP                     | PvP flagged or in a PvP zone           |
+| Resting                 |   |
+| Sex                     | Female / Male                          |
+| Specialization          |   |
+| Swimming                |   |
 
 
 ## Rule Actions
