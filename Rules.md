@@ -25,3 +25,26 @@ The __Add__ or __Edit__ options will bring up the Edit Rule window. Use the drop
 An explanation of the possible conditions and actions is below.
 
 Once you are happy with your rule, click the __Okay__ button to confirm it. Otherwise click __Cancel__ to discard it.
+
+## Rule Conditions
+
+Class
+Faction
+Flyable area
+Party or Raid Group
+Map
+Modifier Key
+PvP
+Resting
+Sex
+Specialization
+Swimming
+
+
+## Rule Actions
+
+SmartMount
+Mount
+Limit
+LimitExclude
+LimitInclude
