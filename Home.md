@@ -64,10 +64,6 @@ For information about doing really clever things using the Advanced
 Options settings, see:
 
 - [Advanced Options](Advanced-Options)
-- [FAQ: Map-specific Mounts](Map-Specific-Mounts)
-- [FAQ: Class-specific Mounts](Class-Specific-Mounts)
-- [FAQ: Spec-specific Mounts](Spec-Specific-Mounts)
-- [FAQ: Single-type Action List](Single-Type-Action-List)
 
  
 ## Slash Commands
