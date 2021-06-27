@@ -6,10 +6,10 @@ Customizable random mount summoning in World of Warcraft, since 2011.
 
 How to use LiteMount
 * [Getting Started](Getting-Started)
+* [Profiles](Profiles)
 * [Priorities](Priorities)
 * [Rules](Rules)
 * [Groups](Groups)
-* [Profiles](Profiles)
 * [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
 * [Copying Target's Mount](Copying-Targets-Mount)
 * [In-Combat Actions](In-Combat-Actions)
