@@ -35,20 +35,22 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 ## Rule Conditions
 
-| Condition               | Description                            |
-| ---                     | ---                                    |
-| Class                   | Player class                           |
-| Faction                 | Player faction                         |
-| Flyable area            | Current area allows flying             |
-| Party or Raid Group     | In a party or raid group               |
-| Map                     |   |
-| Modifier Key            | Alt / Control / Shift or any modifier key is being held down  |
-| PvP                     | PvP flagged or in a PvP zone           |
-| Resting                 |   |
-| Sex                     | Female / Male                          |
-| Specialization          | Current class talent specialization    |
-| Swimming                |   |
-| __Advanced__            | A manually entered condition from the [Advanced Options](Advanced-Options) possibilities  |
+| Condition                   | Description                            |
+| ---                         | ---                                    |
+| Class                       | Player class                           |
+| Faction                     | Player faction                         |
+| Flyable area                | Current area allows flying             |
+| Instance                    | Current instance. Note that LiteMount learns instances as you enter them  |
+| In a Party or Raid Group    |                                        |
+| Map                         | In-game location based on what the current map is  |
+| Modifier Key                | Alt / Control / Shift or any modifier key is being held down  |
+| PvP                         | PvP flagged or in a PvP zone           |
+| Resting                     | In a rest area (e.g.,, a town)         |
+| Sex                         | Female / Male                          |
+| Specialization              | Current class talent specialization    |
+| Swimming                    | Swimming on or under the water         |
+|||
+| __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options) possibilities  |
 
 
 ## Rule Actions
