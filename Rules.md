@@ -19,7 +19,7 @@ If no rules match, the default actions are:
 
 The __Rules__ panel shows the current list of rules for each key binding. To view the rules for a different key binding, use the drop-down menu above the rules list.
 
-The list of rules shows the rules (if any) in the order they are evaluated. To change the order of rules use the up and down arrows on the right side of each rule to move that rule up or down one position.
+The list of rules shows the rules (if any) in the order they are checked. To change the order of rules use the up and down arrows on the right side of each rule to move that rule up or down one position.
 
 Each rule shows the conditions (up to three) on the left side, and the action on the right side. Conditions that must match are shown in green. Conditions that must not match are shown in red. An explanation of each condition is at the end of this page.
 
