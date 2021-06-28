@@ -10,7 +10,7 @@ LiteMount has five priorities that you can set for each mount:
 * 3 - a lot more often (about 6 times more likely than priority 1)
 * 4 - always, LiteMount will always summon a mount from this priority if one is usable
 
-Note that in [Rules](Rules), the __Smart Priority Mount__ action uses these priorities, but the __Random Mount__ action ignores them.
+In [Rules](Rules), the __Smart Priority Mount__ action uses these priorities, but the __Random Mount__ action ignores them.
 
 To set mount priorities:
 
