@@ -55,7 +55,7 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 | Action                  | Description                            |
 | ---                     | ---                                    |
-| Smart Random Mount with Priority  | Randomly summon a mount of the best type for the current situation, with priority.  |
+| Smart Priority Mount    | Randomly summon a mount of the best type for the current situation, with priority.  |
 | Random Mount            | Randomly summon a mount, ignoring priority and situation. |
 | Limit Mounts            | Limit the mounts chosen by all later rules and the default actions.  |
 | Exclude Mounts          | Remove mounts from those available to all later rules.  |
