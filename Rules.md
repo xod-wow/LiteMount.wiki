@@ -72,6 +72,4 @@ The rule action argument allows you to specify which mounts you want to apply th
 | Mount                   | A single mount chosen from a list of all mounts  |
 | Group                   | All mounts in a group defined in the [Groups](Groups) settings  |
 | Flag                    | All mounts matching one of the primary flags SWIM, FLY, RUN, WALK  |
-| Type                    | All mounts of a particular Blizzard mount type   |
-| Family                  | All mounts of a particular mount family  |
 | NONE                    | Match nothing, only useful for Limit  |
