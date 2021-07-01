@@ -48,6 +48,7 @@ The format of a LiteMount action list is:
 - `LeaveVehicle`
 - `Macro`
 - `Mount MOUNTS`
+- `PreCast SPELLS`
 - `Script SCRIPTLINE`
 - `SmartMount MOUNTS`
 - `Spell SPELLS`
@@ -123,7 +124,6 @@ IDs to cancel. CancelAura will only cancel spells that you are able to reapply,
 meaning it won't (for example) cancel Slow Fall someone else cast on you if you aren't a
 mage.
 
-
 ## CopyTargetsMount
 
 Attempts to copy the mount of your target.
@@ -142,7 +142,15 @@ Leave vehicle if in one.
 
 Run the "Unavailable" macro from the LiteMount settings. See the Script
 action if you want to run your own script line.
- 
+
+## PreCast SPELLS
+
+The SPELLS parameter is a comma-separated list of spell names or spell
+IDs to attempt to cast before summoning a Mount Journal mount. You can use this to
+turn on Crusader Aura, Path of Frost, or Water Walking (as examples. E.g.,
+
+`PreCast Crusader Aura, Path of Frost, Water Walking, Slow Fall`
+
 ## Script SLASHCOMMAND
 
 Run a slash command exactly as if you had typed it into the chat box. You must include the entire line including the starting /.
