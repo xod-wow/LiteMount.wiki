@@ -29,6 +29,5 @@ FAQs:
 
 Advanced Use
 * [Advanced Options](Advanced-Options)
-* [Different Keybinds](Different-Keybinds)
 * [Slash Commands](Slash-Commands)
 * [LiteMount in Your Macros](LiteMount-in-Your-Macros)
