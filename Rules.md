@@ -45,7 +45,7 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Map                         | In-game location based on what the current map is  |
 | Modifier Key                | Alt / Control / Shift or any modifier key is being held down  |
 | PvP                         | PvP flagged or in a PvP zone           |
-| Resting                     | In a rest area (e.g.,, a town)         |
+| Resting                     | In a rest area (e.g., a town)          |
 | Sex                         | Female / Male                          |
 | Specialization              | Current class talent specialization    |
 | Swimming                    | Swimming on or under the water         |
