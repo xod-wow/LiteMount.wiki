@@ -51,7 +51,7 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Specialization              | Current class talent specialization    |
 | Swimming                    | Swimming on or under the water         |
 |||
-| __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options) possibilities  |
+| __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options#conditions) possibilities  |
 
 
 ## Rule Actions
