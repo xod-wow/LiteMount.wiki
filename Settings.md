@@ -39,13 +39,13 @@ A flag you have changed from the default will have a red background on the check
 
 Setting the LiteMount flags does not change what the mount can do, only when LiteMount will try to summon it. If in doubt, leave the flags unchanged.
 
-## Macro : Rules
+## Rules
 
 ![](images/Rules.jpg)
 
 See: [Rules](Rules)
 
-## Macro : Groups
+## Groups
 
 ![](images/Groups.jpg)
 
