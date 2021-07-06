@@ -203,7 +203,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | canexitvehicle                    |                                                       |
 | channeling                        | unit is channeling a spell, default player            |
 | class:\<classname>                | any return from UnitClass(unit), default player       |
-| click:\<arg\>                     | for macro users, `/click LM_Bn \<arg>`                |
+| click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                |
 | covenant:\<id or name>            | player is a member of covenant                        |
 | dead                              | unit is dead, default player                          |
 | difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
