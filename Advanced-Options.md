@@ -76,8 +76,8 @@ The selection id:\<n\> matches exactly the one mount with mountID \<n\>
 
 The selection family:\<name> matches mounts with that family.
 
-All other selections are either an exact mount name, or a mount flag to
-match. The default set of mount flags actions is:
+All other selections are either an exact mount name, a mount flag to
+match, or a group name. The possible mount flags are:
 
 - RUN
 - FLY
@@ -85,7 +85,6 @@ match. The default set of mount flags actions is:
 - WALK
 - FAVORITES
 
-You can create and assign your own additional mount flags.
 
 ## Limit / Endlimit
 
