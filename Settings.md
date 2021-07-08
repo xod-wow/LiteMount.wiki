@@ -33,7 +33,7 @@ You can individually toggle these flags:
 * SWIM
 * FLY
 * RUN
-* WALK
+* WALK (A slow ground mount, like the Heirloom chauffeurs)
 
 A flag you have changed from the default will have a red background on the checkbox.
 
