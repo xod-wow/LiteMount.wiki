@@ -112,9 +112,9 @@ of mount that is best for the current situation (Swimming / Flying /
 Running) and choose a mount of that type from the filtered mounts.
 
 
-## Apply Rules
+## ApplyRules
 
-Evaluate the rules from the [Rules](Rules) panel.
+Evaluate the rules from the [Rules](Rules) options panel.
 
 ## CancelAura SPELLS
 
@@ -146,7 +146,7 @@ action if you want to run your own script line.
 
 The SPELLS parameter is a comma-separated list of spell names or spell
 IDs to attempt to cast before summoning a Mount Journal mount. You can use this to
-turn on Crusader Aura, Path of Frost, or Water Walking (as examples. E.g.,
+turn on Crusader Aura, Path of Frost, or Water Walking (as examples). E.g.,
 
 `PreCast Crusader Aura, Path of Frost, Water Walking, Slow Fall`
 
@@ -173,7 +173,7 @@ Stop processing and don't perform any action.
 ## Use ITEMS
 
 The ITEMS parameter is a comma-separated list of item IDs, item names,
-or inventory slot numbers, just like the /use macro command.
+toy names, or inventory slot numbers, just like the /use macro command.
 
 Checks each item in turn to see if it is usable. You cannot use this to
 equip items.
