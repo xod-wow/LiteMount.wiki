@@ -173,7 +173,7 @@ Stop processing and don't perform any action.
 ## Use ITEMS
 
 The ITEMS parameter is a comma-separated list of item IDs, item names,
-toy names, or inventory slot numbers, just like the /use macro command.
+toy names, or inventory slot numbers, similar to the /use macro command.
 
 Checks each item in turn to see if it is usable. You cannot use this to
 equip items.
