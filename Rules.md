@@ -39,10 +39,13 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Condition                   | Description                            |
 | ---                         | ---                                    |
 | Class                       | Player class                           |
+| Covenant                    | Player Shadowlands covenant            |
 | Faction                     | Player faction                         |
 | Flyable area                | Current area allows flying             |
-| Instance                    | Current instance. Note that LiteMount learns instances as you enter them  |
+| Gathered recently           | Gathered a herb/ore in the last 30 seconds  |
 | In a Party or Raid Group    |                                        |
+| Instance                    | Current instance. Note that LiteMount learns instances as you enter them  |
+| Level 60                    | At maximum level (currenly 60)         |
 | Map                         | In-game location based on what the current map is  |
 | Modifier Key                | Alt / Control / Shift or any modifier key is being held down  |
 | PvP                         | PvP flagged or in a PvP zone           |
@@ -50,7 +53,6 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Sex                         | Female / Male                          |
 | Specialization              | Current class talent specialization    |
 | Swimming                    | Swimming on or under the water         |
-|||
 | __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options#conditions) possibilities  |
 
 
@@ -72,5 +74,5 @@ The rule action argument allows you to specify which mounts you want to apply th
 | ---                     | ---  |
 | Mount                   | A single mount chosen from a list of all mounts  |
 | Group                   | All mounts in a group defined in the [Groups](Groups) settings  |
-| Flag                    | All mounts matching one of the primary flags SWIM, FLY, RUN, WALK  |
+| Flag                    | All mounts matching one of the primary flags SWIM, FLY, RUN  |
 | NONE                    | Match nothing, only useful for Limit  |
