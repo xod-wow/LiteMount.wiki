@@ -16,7 +16,7 @@ LeaveVehicle
 Dismount
 CopyTargetsMount
 ApplyRules
-Limit [mod:shift,nosubmerged,flyable] RUN/WALK,~FLY
+Limit [mod:shift,nosubmerged,flyable] RUN,~FLY
 Limit [mod:shift,submerged] -SWIM
 SmartMount
 Macro
@@ -76,13 +76,12 @@ The selection id:\<n\> matches exactly the one mount with mountID \<n\>
 
 The selection family:\<name> matches mounts with that family.
 
-All other selections are either an exact mount name, a mount flag to
-match, or a group name. The possible mount flags are:
+All other selections are either an exact mount name, a mount flag to match, or a group name. The possible mount flags are:
 
 - RUN
 - FLY
 - SWIM
-- WALK
+- SLOW (set on RUN mounts that are slow, e.g. the heirloom chauffeurs)
 - FAVORITES
 
 
