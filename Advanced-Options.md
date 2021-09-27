@@ -206,10 +206,10 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | dead                              | unit is dead, default player                          |
 | difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
+| elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true  |
 | equipped:\<itemID>                | includes mount equipment                              |
 | equipped:\<itemType>              | [Item Types](https://wow.gamepedia.com/ItemType)      |
 | exists                            | unit exists, default target                           |
-| elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true  |
 | extra                             | player has extra action button                        |
 | extra:\<spellID>                  | player has extra action button with given spell       |
 | faction:Horde or faction:Alliance |                                                       |
@@ -230,6 +230,10 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | instance:\<instanceID>            | player is in instance with given ID                   |
 | instance:\<type>                  | One of: arena, pvp, party, raid, scenario             |
 | jump                              | jumped in the last 2 seconds                          |
+| keybind:\<1|2|3|4>                | which LiteMount key binding was pressed               |
+| level                             | player is at maximum level                            |
+| level:\<n>                        | player is specified level                             |
+| level:\<min|max>                  | player is between the levels given                    |
 | map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path  |
 | map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
 | maw                               | in The Maw (Shadowlands) zone                         |
@@ -255,8 +259,8 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | raid                              | unit is in our raid, default "target"                 |
 | random:\<percent>                 | random roll percentage chance, 1-100                  |
 | realm:\<realmName>                | as returned by /dump GetRealmName()                   |
-| role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
 | resting                           |                                                       |
+| role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
 | sameunit:\<unit>                  | unit (default player) and argument are the same unit  |
 | sex:\<n>                          | 2 = male, 3 = female                                  |
 | shapeshift                        | player is shapeshifted                                |
