@@ -230,7 +230,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | instance:\<instanceID>            | player is in instance with given ID                   |
 | instance:\<type>                  | One of: arena, pvp, party, raid, scenario             |
 | jump                              | jumped in the last 2 seconds                          |
-| keybind:\<1|2|3|4>                | which LiteMount key binding was pressed               |
+| keybind:\<1\|2\|3\|4>             | which LiteMount key binding was pressed               |
 | level                             | player is at maximum level                            |
 | level:\<n>                        | player is specified level                             |
 | level:\<min|max>                  | player is between the levels given                    |
