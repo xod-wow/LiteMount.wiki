@@ -2,8 +2,7 @@ By default, LiteMount looks for a usable action in the following list (in this o
 
 1. Cast Slow Fall, Levitate, Glide or Zen Flight if falling for more than 1s.
 1. Exit vehicle : if you are in a vehicle that can be exited.
-1. Dismount : if you are mounted.
-1. Cancelform : if you are in travel or ghost wolf form.
+1. Dismount : if you are mounted (includes cancelling Travel Form).
 1. Copy target's mount : if target is a player, is mounted, and you know that mount.
 1. Apply any Rules settings.
 1. Mount a swimming mount : if you have been swimming for more than 1s and SHIFT is not held down.
