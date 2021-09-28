@@ -9,7 +9,7 @@ Activate LiteMount while moving or jumping to activate Travel Form.
 
 Go into the settings and set the unavailable macro to:
 ```
-/cast Cat Form(Shapeshift)`
+/cast Cat Form(Shapeshift)
 ```
 and the combat macro to
 ```
