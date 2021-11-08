@@ -10,4 +10,4 @@ On the right is a list of mounts, with a tick to indicate that they are a member
 
 After selecting a group, check and uncheck mounts in the mounts list to add and remove them from the group.
 
-The __Delete__ button on the bottom right will delete the currently selected group.
+The __Delete__ button on the bottom right will delete the currently selected group, and the __Rename__ button next to it will bring up a dialog to rename the currently selected group.
