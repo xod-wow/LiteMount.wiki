@@ -221,8 +221,10 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | form                              | In a shapeshift form                                  |
 | form:slow                         | Slow druid Travel Form from being cast in combat      |
 | form:\<formID>                    | see [GetShapeshiftForm](https://wow.gamepedia.com/API_GetShapeshiftForm)  |
-| group _or_ group:party            | player is in a party group                            |
+| group                             | player is in a party or raid group                    |
+| group:party                       | player is in a party group                            |
 | group:raid                        | player is in a raid group                             |
+| group:crossfaction                | player is in a cross-faction group (party or raid)    |
 | harm                              | unit is hostile, default target                       |
 | help                              | unit is friendly, default target                      |
 | indoors                           |                                                       |
