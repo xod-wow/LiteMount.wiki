@@ -13,6 +13,7 @@ To report a bug:
 1. In your web browser, go to the
    [Github Create Issue Page](https://github.com/xod-wow/LiteMount/issues/new)
 1. Paste the copied text from the clipboard into the Description field (ctrl-V or command-V).
+1. If the text is too big for a comment, please save it into a .txt file and attach it instead.
 1. Answer the questions at the top of the text and give as much detail about the bug as you can.
 
 It will also help if you enable "script errors" in-game by typing into the chat window:
