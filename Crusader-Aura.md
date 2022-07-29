@@ -1,8 +1,8 @@
 To get LiteMount to cast Crusader Aura every time you mount up, you will need to use the [Advanced Options](Advanced-Options).
 
-In the action list for the key binding(s), after the line that says
+In the action list for the key binding(s), before the line that says
 
-`Dismount`
+`CopyTargetsMount`
 
 copy-and-paste this into a new line:
 
