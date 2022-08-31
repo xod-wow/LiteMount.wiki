@@ -1,7 +1,5 @@
 By default, LiteMount looks for a usable action in the following list (in this order), and stops when it first finds one:
 
-1. Cast Slow Fall, Levitate, Glide or Zen Flight if falling for more than 1s.
-1. Use Hearty Dragon Plume or Rocfeather Skyhorn Kite if falling fore more than 1s.
 1. Exit vehicle : if you are in a vehicle that can be exited.
 1. Dismount : if you are mounted (includes cancelling Travel Form).
 1. Copy target's mount : if target is a player, is mounted, and you know that mount.
@@ -10,6 +8,7 @@ By default, LiteMount looks for a usable action in the following list (in this o
 1. Mount a flying mount : if you are in a flyable area and one is usable, and SHIFT is not held down.
 1. Mount a ground mount : if one is usable.
 1. Mount a slow ground mount : if one is usable.
+1. If you are falling, try Slow Fall, Levitate, Glide, Zen Flight, Hearty Dragon Plume or Rocfeather Skyhorn Kite.
 1. Run the "Unavailable" macro : if one is set.
 
 If you are moving or falling it will only consider instant-cast mounts
