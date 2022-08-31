@@ -1,6 +1,6 @@
  ![](images/Groups.jpg)
 
-The __Groups__ panel allows you to create and manage named groups of mounts. These groups can be used in [Rules](Rules) and also in the [Advanced-Options](Advanced-Options).
+The __Groups__ panel allows you to create and manage named groups of mounts. These groups can be used in [Rules](Rules) and also in the [Advanced Options](Advanced-Options).
 
 On the left is a list of your mount groups. Click on a group to select it, or on the __Add__ button to create a new group.
 
