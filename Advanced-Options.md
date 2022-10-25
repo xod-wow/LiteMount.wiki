@@ -201,10 +201,11 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | canexitvehicle                    |                                                       |
 | channeling                        | unit is channeling a spell, default player            |
 | class:\<classname>                | any return from UnitClass(unit), default player       |
-| click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                |
+| click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                 |
 | covenant:\<id or name>            | player is a member of covenant                        |
 | dead                              | unit is dead, default player                          |
 | difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
+[ dragonridable                     | Can Dragon Ride in current area                       |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
 | elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true  |
 | equipped:\<itemID>                | includes mount equipment                              |
