@@ -238,7 +238,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | keybind:\<1\|2\|3\|4>             | which LiteMount key binding was pressed               |
 | level                             | player is at maximum level                            |
 | level:\<n>                        | player is specified level                             |
-| level:\<min\|max\>                | player is between the levels given                    |
+| level:\<min/max\>                | player is between the levels given                    |
 | map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path  |
 | map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
 | maw                               | in The Maw (Shadowlands) zone                         |
