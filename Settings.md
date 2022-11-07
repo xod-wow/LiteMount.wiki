@@ -29,11 +29,12 @@ You can filter the list of mounts by using the drop-down menu and search box at 
 1. Set the priority for all of the currently displayed mounts with the arrows in the header row.
 1. Set the flags using the check boxes on the right side.
 
-You can individually toggle these flags:
+You can individually toggle these flags, restricted by what the mount is capable of:
 
-* SWIM
-* FLY
-* RUN
+* Ground
+* Flying
+* Aquatic
+* Dragonriding
 
 A flag you have changed from the default will have a red background on the checkbox.
 
