@@ -2,7 +2,7 @@ Open the LiteMount options panel from the Blizzard interface settings or by usin
 
 If you get confused click the "Defaults" button to reset the options for the panel you are viewing.
 
-Most settings are stored in a profile, which is selectable per-character. Use the drop-down menu at the top right of the settings panels to select a profile, and to create and delete profiles.
+Most settings are stored in a profile, which is selectable per-character. Use the profiles panel to change and manage profiles.
 
 ## General
 
