@@ -76,6 +76,8 @@ See: [Advanced Options](Advanced-Options)
 
 Here you can select a profile for the current character, and manage profiles.
 
+See: [Profiles](Profiles)
+
 ## Report Bug
 
 ![](images/Report-Bug.jpg)
