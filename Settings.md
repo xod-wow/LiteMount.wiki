@@ -70,6 +70,12 @@ Here you can set and enable a macro that LiteMount will run if activated while y
 
 See: [Advanced Options](Advanced-Options)
 
+## Profiles
+
+![](images/Profiles.jpg)
+
+Here you can select a profile for the current character, and manage profiles.
+
 ## Report Bug
 
 See: [Report a Bug](Report-Bug)
