@@ -207,7 +207,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | covenant:\<id or name>            | player is a member of covenant                        |
 | dead                              | unit is dead, default player                          |
 | difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
-| dragonridable                     | Can Dragon Ride in current area                       |
+| dragonridable                     | Can Dragonride in current area and know Dragonriding  |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
 | elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true  |
 | equipped:\<itemID>                | includes mount equipment                              |
