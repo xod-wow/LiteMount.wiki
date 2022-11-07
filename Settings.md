@@ -78,4 +78,6 @@ Here you can select a profile for the current character, and manage profiles.
 
 ## Report Bug
 
+![](images/Report-Bug.jpg)
+
 See: [Report a Bug](Report-Bug)
