@@ -81,7 +81,9 @@ All other selections are either an exact mount name, a mount flag to match, or a
 - RUN
 - FLY
 - SWIM
+- DRAGONRIDING
 - SLOW (set on RUN mounts that are slow, e.g. the heirloom chauffeurs)
+- JOURNAL (mounts from the Mount Journal, nothing extra)
 - FAVORITES
 
 
