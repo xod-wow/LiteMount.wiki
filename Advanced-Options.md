@@ -7,19 +7,27 @@ four LiteMount key bindings.
 
 ## Example
 
-This is the default action list from LiteMount 9.1.0:
+This is the default action list from LiteMount 10.0.8:
 
 ```
-# Slow Fall, Levitate, Zen Flight, Glide, Flap
-Spell [falling] 130, 1706, 125883, 131347, 164862
 LeaveVehicle
-Dismount
+Dismount [nofalling]
 CopyTargetsMount
 ApplyRules
 Limit [mod:shift,nosubmerged,flyable] RUN,~FLY
+Limit [mod:shift,nosubmerged,dragonridable] RUN,~DRAGONRIDING
 Limit [mod:shift,submerged] -SWIM
 SmartMount
+IF [falling]
+  # Slow Fall, Levitate, Zen Flight, Glide, Flap
+  Spell 130, 1706, 125883, 131347, 164862
+  # Hearty Dragon Plume, Rocfeather Skyhorn Kite
+  Use 182729, 131811
+  # Last resort dismount even if falling
+  Dismount
+END
 Macro
+
 ```
 
  
