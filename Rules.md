@@ -26,9 +26,11 @@ Each rule shows the conditions (up to three) on the left side, and the action on
 
 Clicking on a rule will select it. The __Edit__ button will edit the selected rule, the __Delete__ button will delete the selected rule, and the __Add__ button will add a new rule above the currently selected rule (or at the top if no rule is selected).
 
+The __Add__ or __Edit__ options will bring up the Edit Rule window.
+
 ![](images/Rules-Edit.jpg)
 
-The __Add__ or __Edit__ options will bring up the Edit Rule window. Use the drop-down menus to select the condition type and argument for up to three conditions, and the action and argument. If all three conditions are NONE the action is always applied. If the check box showing a red cross is ticked for a condition, that condition must not match (be false), otherwise the condition must match (be true).
+Use the drop-down menus to select the condition type and argument for up to three conditions, and the action and argument. If all three conditions are NONE the action is always applied. If the check box showing a red cross is ticked for a condition, that condition must not match (be false), otherwise the condition must match (be true).
 
 An explanation of the possible conditions and actions is below.
 
@@ -40,19 +42,21 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | ---                         | ---                                    |
 | Class                       | Player class                           |
 | Covenant                    | Player Shadowlands covenant            |
+| Dragonriding area           | Current area allows dragonriding       |
 | Faction                     | Player faction                         |
 | Flyable area                | Current area allows flying             |
 | Gathered recently           | Gathered a herb/ore in the last 30 seconds  |
 | In a Party or Raid Group    |                                        |
 | Instance                    | Current instance. Note that LiteMount learns instances as you enter them  |
-| Level 60                    | At maximum level (currenly 60)         |
 | Map                         | In-game location based on what the current map is  |
+| Max Level                   | At maximum level (currenly 70)         |
 | Modifier Key                | Alt / Control / Shift or any modifier key is being held down  |
 | PvP                         | PvP flagged or in a PvP zone           |
 | Resting                     | In a rest area (e.g., a town)          |
 | Sex                         | Female / Male                          |
 | Specialization              | Current class talent specialization    |
 | Swimming                    | Swimming on or under the water         |
+| Talent loadout              | Currently active talent loadout (by name)  |
 | __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options#conditions) possibilities  |
 
 
