@@ -274,6 +274,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | resting                           |                                                       |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                |
 | sameunit:\<unit>                  | unit (default player) and argument are the same unit  |
+| season:\<season>                  | spring, summer, fall or winter                        |
 | sex:\<n>                          | 2 = male, 3 = female                                  |
 | shapeshift                        | player is shapeshifted                                |
 | spec:\<specNum>                   | 1/2/3/4                                               |
