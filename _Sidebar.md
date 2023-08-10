@@ -21,6 +21,7 @@ Reporting a Bug
 
 FAQs:
 * [Cat Form (Druids)](Cat-Form-(Druids))
+* [Chauffeur Mounts](Chauffeur-Mounts)
 * [Crusader Aura](Crusader-Aura)
 * [Disabling Mounts](Disabling-Mounts)
 * [Ghost Wolf (Shamans)](Ghost-Wolf-(Shamans))
