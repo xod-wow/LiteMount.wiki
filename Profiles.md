@@ -3,6 +3,7 @@ LiteMount supports profiles – separate configurations that are independent and
 Profiles are accessed from the Profiles options panel. From this panel you can choose the profile for this character, as well as create and delete profiles.
 
 ![](images/Profiles.jpg)
+
 LiteMount remembers which profile each character has selected, and will use that profile each time you log in.
 
 ## Export/Import
