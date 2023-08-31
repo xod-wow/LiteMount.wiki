@@ -56,6 +56,7 @@ The format of a LiteMount action list is:
 - `Macro`
 - `Mount MOUNTS`
 - `PreCast SPELLS`
+- `PreUse ITEMS`
 - `Script SCRIPTLINE`
 - `SmartMount MOUNTS`
 - `Spell SPELLS`
@@ -158,6 +159,13 @@ turn on Crusader Aura, Path of Frost, or Water Walking (as examples). E.g.,
 
 `PreCast Crusader Aura, Path of Frost, Water Walking, Slow Fall`
 
+## PreUse ITEMS
+
+The ITEMS parameter is a comma-separated list of items (see "Use" action for detaails
+to attempt to use before summoning a Mount Journal mount.
+
+`PreUse Prismatic Bauble`
+
 ## Script SLASHCOMMAND
 
 Run a slash command exactly as if you had typed it into the chat box. You must include the entire line including the starting /.
@@ -243,9 +251,10 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | instance:\<type>                  | One of: arena, pvp, party, raid, scenario             |
 | jump                              | jumped in the last 2 seconds                          |
 | keybind:\<1\|2\|3\|4>             | which LiteMount key binding was pressed               |
+| known:\<spell>                    | spell or talent is known, takes spell IDs or spellbook spell names  |
 | level                             | player is at maximum level                            |
 | level:\<n>                        | player is specified level                             |
-| level:\<min/max\>                | player is between the levels given                    |
+| level:\<min/max\>                 | player is between the levels given                    |
 | map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path  |
 | map:\*\<uiMapID>                  | prefix with * to check exactly the current map        |
 | maw                               | in The Maw (Shadowlands) zone                         |
@@ -283,7 +292,6 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | stealthed                         | player is stealthed                                   |
 | submerged                         | in water, not floating                                |
 | swimming                          | in water, includes floating                           |
-| talent:\<row\>/\<talent\>         |                                                       |
 | tracking:\<name>                  | same as on the minimap button menu, e.g. "Find Herbs" |
 | true                              |                                                       |
 | waterwalking                      | can walk on water (mount equipment or buff)           |
