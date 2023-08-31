@@ -161,7 +161,7 @@ turn on Crusader Aura, Path of Frost, or Water Walking (as examples). E.g.,
 
 ## PreUse ITEMS
 
-The ITEMS parameter is a comma-separated list of items (see "Use" action for detaails
+The ITEMS parameter is a comma-separated list of items (see "Use" action for details)
 to attempt to use before summoning a Mount Journal mount.
 
 `PreUse Prismatic Bauble`
