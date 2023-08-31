@@ -297,28 +297,8 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | waterwalking                      | can walk on water (mount equipment or buff)           |
 | xmog:\<setName or setID\>         | transmog set is active                                |
 | xmog:\<outfitName>                | transmog outfit (user-created set) is active          |
-| xmog:\<slotNum\>/\<appearanceID\> | /litemount xmog \<slotNum\> shows current             |
 
-  
-## Variables
 
-The following variables can be used in action lists, and will be replaced
-before the action line is evaluated. You must include the text exactly
-as listed, including the curly brackets.
-
-- {CLASSID} the global class ID number of the player's class
-- {CLASS} the non-localized English name of the player's class (e.g., WARRIOR)
-- {CLASS\_L} - localized
-- {FACTION} "Horde" or "Alliance"
-- {FACTION\_L} - localized
-- {MAPID} current map "uiMapID" number. /litemount maps \<searchText\>
-- {RACE} - non-localized English name of the player's race
-- {RACE\_L} - localized
-- {ROLE} current spec's game role; one of DAMAGER, TANK, HEALER
-- {SPEC} current spec's number within your class (1/2/3 etc).
-- {SPECID} the global spec ID of the players class+spec. See https://wow.gamepedia.com/SpecializationID
-
- 
 ## Randomness
 
 There are two randomizing conditions available:
