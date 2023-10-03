@@ -2,7 +2,7 @@ Thanks to the amazing people at [DataForAzeroth](https://www.dataforazeroth.com/
 
 ![](images/EnableRarity.jpg)
 
-If you enable this option, priorities are no longer used to determine how often to summon each mount, except for priority 0 which will still disable a mount. The priorities are displayed as grey in the Mounts settings tab.
+If you enable this option, priorities are no longer used to determine how often to summon each mount, except for priority 0 which will still disable a mount. The inactive priorities are displayed as grey in the Mounts settings tab.
 
 ![](images/PrioritiesDisabledByRarity.jpg)
 
