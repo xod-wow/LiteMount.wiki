@@ -1,5 +1,3 @@
-## Priorities
-
 ![](images/Priority.jpg)
 
 LiteMount has five priorities that you can set for each mount:
