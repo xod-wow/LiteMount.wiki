@@ -6,6 +6,6 @@ If you enable this option, priorities are no longer used to determine how often 
 
 ![](images/PrioritiesDisabledByRarity.jpg)
 
-The rarity data is provided by the MountsRarity AddOn, and is updated on every LiteMount release. If you want more frequently updated data, please also install the MountsRarity addon from [Curseforge](https://www.curseforge.com/wow/addons/mountsrarity) or [Github](https://github.com/sgade/MountsRarity).
+The rarity data is provided by the MountsRarity AddOn library, and is updated on every LiteMount release. If you want more frequently updated data, please also install the MountsRarity addon from [Curseforge](https://www.curseforge.com/wow/addons/mountsrarity) or [Github](https://github.com/sgade/MountsRarity).
 
 Many thanks to Sören Gade for contributing the rarity support and maintaining the MountsRarity AddOn.
