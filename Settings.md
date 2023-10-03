@@ -31,6 +31,8 @@ You can filter the list of mounts by using the drop-down menu and search box at 
 1. Set the priority for all of the currently displayed mounts with the arrows in the header row.
 1. Set the flags using the check boxes on the right side.
 
+**If you have chosen to summon mounts by rarity (using the checkbox on the General settings tab) then only priority 0 (disabled) is used and all other priority settings are ignored. If that option is chosen the priorities are shown in grey instead of their colors.**
+
 You can individually toggle these flags, restricted by what the mount is capable of:
 
 * Ground
