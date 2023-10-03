@@ -8,6 +8,7 @@ How to use LiteMount
 * [Getting Started](Getting-Started)
 * [Profiles](Profiles)
 * [Priorities](Priorities)
+* [Using Mount Rarity as Priority](Using-Mount-Rarity-as-Priority)
 * [Rules](Rules)
 * [Groups](Groups)
 * [Using Flying Mounts as Ground Mounts](Using-Flying-Mounts-as-Ground-Mounts)
