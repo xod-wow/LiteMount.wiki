@@ -1,7 +1,7 @@
 ![](images/Keybindings.jpg)
 
 1. Open the WoW "Key Bindings" settings.
-1. Find the LiteMount key bindings under the "AddOns" category.
+1. Find the LiteMount key bindings under the "LiteMount" category.
 1. Bind a key to "LiteMount Key Binding 1" (and the other 3 if you want to use [Rules](Rules)).
 1. Push the key to summon a random location-aware mount, or dismount you if you are mounted.
 
