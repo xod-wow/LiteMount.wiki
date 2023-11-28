@@ -13,7 +13,7 @@ action is applied.
 
 If no (mounting) rules match, the default actions are:
 
-1. If SHIFT is held exclude dragonriding mounts (in a dragonriding area), flying mounts (if not swimming) or aquatic mounts (if swimming)
+1. If SHIFT is held exclude dragonriding mounts (in a dragonriding area), flying mounts (if not swimming) or aquatic mounts (if swimming).
 2. Summon a random mount of the best kind for the current situation, with priority.
 
 ## Managing rules
