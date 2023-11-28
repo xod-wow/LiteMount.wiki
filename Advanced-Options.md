@@ -210,8 +210,8 @@ ENDIF
 
 These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
-| Condition                         | Description                                                                           | In classic?  |
-| ---                               | ---                                                                                   | Y  |
+| Condition                         | Description                                                                           | Classic?  |
+| ---                               | ---                                                                                   | ---  |
 | achievement:\<achievementID>      | player has completed achievement                                                      |    |
 | advflyable                        | blizzard's dragonriding check                                                         | Y  |
 | aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player                                | Y  |
