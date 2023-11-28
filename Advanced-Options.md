@@ -272,6 +272,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | name:\<characterName>             | unit has specified name, default player                                               | Y  |
 | outdoors                          |                                                                                       | Y  |
 | party                             | unit is in our party, default target                                                  | Y  |
+
 | pcall:\<code>                     | run some arbitrary LUA script and check if the value is true                          | Y  |
 | pet                               | unit has a pet, default player                                                        | Y  |
 | pet:\<petName>                    | unit has pet with specified name                                                      | Y  |
