@@ -255,7 +255,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | instance:\<type>                  | One of: arena, pvp, party, raid, scenario                                             | Y  |
 | jump                              | jumped in the last 2 seconds                                                          | Y  |
 | keybind:\<1\|2\|3\|4>             | which LiteMount key binding was pressed                                               | Y  |
-| known:\<spell>                    | spell or talent is known, takes spell IDs or spellbook spell names                    | Y  |
+| known:\<spell>                    | spell or talent is known, takes spell IDs or spellbook/talent spell names             | Y  |
 | level                             | player is at maximum level                                                            | Y  |
 | level:\<n>                        | player is specified level                                                             | Y  |
 | level:\<min/max\>                 | player is between the levels given (inclusive)                                        | Y  |
