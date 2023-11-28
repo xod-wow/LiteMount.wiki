@@ -292,13 +292,13 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | resting                           |                                                                                       | Y  |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                                                | Y  |
 | sameunit:\<unit>                  | unit (default player) and argument are the same unit                                  | Y  |
-
 | season:\<season>                  | spring, summer, fall or winter (northern hemisphere)                                  |    |
 | sex:\<n>                          | 2 = male, 3 = female, blame Blizzard                                                  | Y  |
 | shapeshift                        | player is shapeshifted                                                                | Y  |
 | spec:\<specNum>                   | 1/2/3/4                                                                               |    |
 | spec:\<specID>                    | See [SpecializationID](https://warcraft.wiki.gg/wiki/SpecializationID)                |    |
 | spec:\<specRole>                  | DAMAGER/HEALER/TANK                                                                   |    |
+
 | stationary:\<seconds>             | not moving for seconds or longer                                                      | Y  |
 | stealthed                         | player is stealthed                                                                   | Y  |
 | submerged                         | in water, not floating                                                                | Y  |
