@@ -298,7 +298,6 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | spec:\<specNum>                   | 1/2/3/4                                                                               |    |
 | spec:\<specID>                    | See [SpecializationID](https://warcraft.wiki.gg/wiki/SpecializationID)                |    |
 | spec:\<specRole>                  | DAMAGER/HEALER/TANK                                                                   |    |
-
 | stationary:\<seconds>             | not moving for seconds or longer                                                      | Y  |
 | stealthed                         | player is stealthed                                                                   | Y  |
 | submerged                         | in water, not floating                                                                | Y  |
@@ -306,6 +305,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | tracking:\<name>                  | same as on the minimap button menu, e.g. "Find Herbs"                                 |    |
 | true                              |                                                                                       | Y  |
 | waterwalking                      | can walk on water (mount equipment or buff)                                           | Y  |
+
 | xmog:\<setName or setID\>         | transmog set is active                                                                |    |
 | xmog:\<outfitName>                | transmog outfit (user-created set) is active                                          |    |
 
