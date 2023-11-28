@@ -305,8 +305,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | tracking:\<name>                  | same as on the minimap button menu, e.g. "Find Herbs"                                 |    |
 | true                              |                                                                                       | Y  |
 | waterwalking                      | can walk on water (mount equipment or buff)                                           | Y  |
-
-| xmog:\<setName or setID\>         | transmog set is active                                                                |    |
+| xmog:\<setName or setID>          | transmog set is active                                                                |    |
 | xmog:\<outfitName>                | transmog outfit (user-created set) is active                                          |    |
 
 
