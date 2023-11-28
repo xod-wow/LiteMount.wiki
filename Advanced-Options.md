@@ -211,100 +211,100 @@ ENDIF
 These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
 | Condition                         | Description                                                                           | In classic?  |
-| ---                               | ---                                                                                   | *  |
+| ---                               | ---                                                                                   | Y  |
 | achievement:\<achievementID>      | player has completed achievement                                                      |    |
-| advflyable                        | blizzard's dragonriding check                                                         | *  |
-| aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player                                | *  |
-| breathbar                         | player has the breath bar from being underwater                                       | *  |
-| canexitvehicle                    |                                                                                       | *  |
-| channeling                        | unit is channeling a spell, default player                                            | *  |
-| class:\<classname>                | any return from UnitClass(unit), default player                                       | *  |
-| click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                                                 | *  |
+| advflyable                        | blizzard's dragonriding check                                                         | Y  |
+| aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player                                | Y  |
+| breathbar                         | player has the breath bar from being underwater                                       | Y  |
+| canexitvehicle                    |                                                                                       | Y  |
+| channeling                        | unit is channeling a spell, default player                                            | Y  |
+| class:\<classname>                | any return from UnitClass(unit), default player                                       | Y  |
+| click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                                                 | Y  |
 | covenant:\<id or name>            | player is a member of shadowlands covenant                                            |    |
-| dead                              | unit is dead, default player                                                          | *  |
-| difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://warcraft.wiki.gg/wiki/DifficultyID)  | *  |
+| dead                              | unit is dead, default player                                                          | Y  |
+| difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://warcraft.wiki.gg/wiki/DifficultyID)  | Y  |
 | dragonridable                     | Can dragonride in current area and know dragonriding                                  |    |
 | dragonriding                      | Currently mounted on a dragonriding mount                                             |    |
-| draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52                                 | *  |
-| elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true                          | *  |
-| equipped:\<itemID>                | includes mount equipment                                                              | *  |
-| equipped:\<itemType>              | [Item Types](https://warcraft.wiki.gg/wiki/ItemType)                                  | *  |
-| exists                            | unit exists, default target                                                           | *  |
-| extra                             | player has extra action button                                                        | *  |
-| extra:\<spellID>                  | player has extra action button with given spell                                       | *  |
-| faction:Horde or faction:Alliance |                                                                                       | *  |
-| falling                           | falling for more than 0.5 seconds                                                     | *  |
-| false                             |                                                                                       | *  |
-| floating                          | on the water surface, based on jumping out                                            | *  |
-| flyable                           | currrent area allows flying                                                           | *  |
-| flying                            | currently flying (on a flying mount)                                                  | *  |
-| form                              | In a shapeshift form                                                                  | *  |
-| form:slow                         | Slow druid Travel Form from being cast in combat                                      | *  |
-| form:\<formID>                    | see [GetShapeshiftForm](https://warcraft.wiki.gg/wiki/API_GetShapeshiftForm)          | *  |
-| gather or gather:\<type>          | gathered in the last 30 seconds, type can be "herb" or "ore"                          | *  |
-| group                             | player is in a party or raid group                                                    | *  |
-| group:party                       | player is in a party group                                                            | *  |
-| group:raid                        | player is in a raid group                                                             | *  |
-| group:crossfaction                | player is in a cross-faction group (party or raid)                                    | *  |
-| harm                              | unit is hostile, default target                                                       | *  |
-| help                              | unit is friendly, default target                                                      | *  |
-| holiday:\<id>                     | holiday event active, e.g, https://www.wowhead.com/event=404/pilgrims-bounty          | *  |
-| indoors                           |                                                                                       | *  |
-| instance                          | player is in an instance                                                              | *  |
-| instance:\<instanceID>            | player is in instance with given ID                                                   | *  |
-| instance:\<type>                  | One of: arena, pvp, party, raid, scenario                                             | *  |
-| jump                              | jumped in the last 2 seconds                                                          | *  |
-| keybind:\<1\|2\|3\|4>             | which LiteMount key binding was pressed                                               | *  |
-| known:\<spell>                    | spell or talent is known, takes spell IDs or spellbook spell names                    | *  |
-| level                             | player is at maximum level                                                            | *  |
-| level:\<n>                        | player is specified level                                                             | *  |
-| level:\<min/max\>                 | player is between the levels given (inclusive)                                        | *  |
+| draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52                                 | Y  |
+| elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true                          | Y  |
+| equipped:\<itemID>                | includes mount equipment                                                              | Y  |
+| equipped:\<itemType>              | [Item Types](https://warcraft.wiki.gg/wiki/ItemType)                                  | Y  |
+| exists                            | unit exists, default target                                                           | Y  |
+| extra                             | player has extra action button                                                        | Y  |
+| extra:\<spellID>                  | player has extra action button with given spell                                       | Y  |
+| faction:Horde or faction:Alliance |                                                                                       | Y  |
+| falling                           | falling for more than 0.5 seconds                                                     | Y  |
+| false                             |                                                                                       | Y  |
+| floating                          | on the water surface, based on jumping out                                            | Y  |
+| flyable                           | currrent area allows flying                                                           | Y  |
+| flying                            | currently flying (on a flying mount)                                                  | Y  |
+| form                              | In a shapeshift form                                                                  | Y  |
+| form:slow                         | Slow druid Travel Form from being cast in combat                                      | Y  |
+| form:\<formID>                    | see [GetShapeshiftForm](https://warcraft.wiki.gg/wiki/API_GetShapeshiftForm)          | Y  |
+| gather or gather:\<type>          | gathered in the last 30 seconds, type can be "herb" or "ore"                          | Y  |
+| group                             | player is in a party or raid group                                                    | Y  |
+| group:party                       | player is in a party group                                                            | Y  |
+| group:raid                        | player is in a raid group                                                             | Y  |
+| group:crossfaction                | player is in a cross-faction group (party or raid)                                    | Y  |
+| harm                              | unit is hostile, default target                                                       | Y  |
+| help                              | unit is friendly, default target                                                      | Y  |
+| holiday:\<id>                     | holiday event active, e.g, https://www.wowhead.com/event=404/pilgrims-bounty          | Y  |
+| indoors                           |                                                                                       | Y  |
+| instance                          | player is in an instance                                                              | Y  |
+| instance:\<instanceID>            | player is in instance with given ID                                                   | Y  |
+| instance:\<type>                  | One of: arena, pvp, party, raid, scenario                                             | Y  |
+| jump                              | jumped in the last 2 seconds                                                          | Y  |
+| keybind:\<1\|2\|3\|4>             | which LiteMount key binding was pressed                                               | Y  |
+| known:\<spell>                    | spell or talent is known, takes spell IDs or spellbook spell names                    | Y  |
+| level                             | player is at maximum level                                                            | Y  |
+| level:\<n>                        | player is specified level                                                             | Y  |
+| level:\<min/max\>                 | player is between the levels given (inclusive)                                        | Y  |
 | loadout:\<name>                   | named talent loadout is active                                                        |    |
-| location:\<name>                  | checks both current map and current instance name                                     | *  |
-| map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path         | *  |
-| map:\*\<uiMapID>                  | prefix with * to check exactly the current map                                        | *  |
-| maw                               | in The Maw (Shadowlands) zone                                                         | *  |
-| member:\<name>                    | player is in current party/raid (supports name-realm also)                            | *  |
-| member:\<btag>                    | you can only look up btags of your battle.net friends                                 | *  |
-| mod or mod:\<modifier>            | alt, ctrl, shift and also lalt, ralt, etc. [mod:alt/ctrl] works if either are held    | *  |
-| mounted                           |                                                                                       | *  |
-| moving                            |                                                                                       | *  |
-| name:\<characterName>             | unit has specified name, default player                                               | *  |
-| outdoors                          |                                                                                       | *  |
-| party                             | unit is in our party, default target                                                  | *  |
-| pcall:\<code>                     | run some arbitrary LUA script and check if the value is true                          | *  |
-| pet                               | unit has a pet, default player                                                        | *  |
-| pet:\<petName>                    | unit has pet with specified name                                                      | *  |
-| pet:\<petFamily>                  | See [UnitCreatureFamily](https://warcraft.wiki.gg/wiki/API_UnitCreatureFamily)        | *  |
-| playermodel:\<modelFileID>        | player 3D model uses given file ID. "/litemount playermodel" to show current.         | *  |
+| location:\<name>                  | checks both current map and current instance name                                     | Y  |
+| map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path         | Y  |
+| map:\Y\<uiMapID>                  | prefix with Y to check exactly the current map                                        | Y  |
+| maw                               | in The Maw (Shadowlands) zone                                                         | Y  |
+| member:\<name>                    | player is in current party/raid (supports name-realm also)                            | Y  |
+| member:\<btag>                    | you can only look up btags of your battle.net friends                                 | Y  |
+| mod or mod:\<modifier>            | alt, ctrl, shift and also lalt, ralt, etc. [mod:alt/ctrl] works if either are held    | Y  |
+| mounted                           |                                                                                       | Y  |
+| moving                            |                                                                                       | Y  |
+| name:\<characterName>             | unit has specified name, default player                                               | Y  |
+| outdoors                          |                                                                                       | Y  |
+| party                             | unit is in our party, default target                                                  | Y  |
+| pcall:\<code>                     | run some arbitrary LUA script and check if the value is true                          | Y  |
+| pet                               | unit has a pet, default player                                                        | Y  |
+| pet:\<petName>                    | unit has pet with specified name                                                      | Y  |
+| pet:\<petFamily>                  | See [UnitCreatureFamily](https://warcraft.wiki.gg/wiki/API_UnitCreatureFamily)        | Y  |
+| playermodel:\<modelFileID>        | player 3D model uses given file ID. "/litemount playermodel" to show current.         | Y  |
 | profession:\<id or name>          | Player has specified profession                                                       |    |
-| pvp                               | unit is pvp flagged, default player                                                   | *  |
-| pvp:arena                         | Current zone is a PVP arena                                                           | *  |
-| pvp:contested                     | Current zone is PVP contested                                                         | *  |
-| pvp:friendly                      | Current zone is PVP friendly                                                          | *  |
-| pvp:hostile                       | Current zone is PVP hostile                                                           | *  |
-| pvp:sanctuary                     | Current zone is PVP sanctuary                                                         | *  |
-| qfc:\<questid>                    | C\_QuestLog.IsQuestFlaggedCompleted                                                   | *  |
-| race:\<raceName>                  | any return value from UnitRace(unit), default player                                  | *  |
-| raid                              | unit is in our raid, default "target", blame Blizzard                                 | *  |
-| random:\<percent>                 | random roll percentage chance, 1-100                                                  | *  |
-| realm:\<realmName>                | as returned by /dump GetRealmName()                                                   | *  |
-| resting                           |                                                                                       | *  |
-| role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                                                | *  |
-| sameunit:\<unit>                  | unit (default player) and argument are the same unit                                  | *  |
+| pvp                               | unit is pvp flagged, default player                                                   | Y  |
+| pvp:arena                         | Current zone is a PVP arena                                                           | Y  |
+| pvp:contested                     | Current zone is PVP contested                                                         | Y  |
+| pvp:friendly                      | Current zone is PVP friendly                                                          | Y  |
+| pvp:hostile                       | Current zone is PVP hostile                                                           | Y  |
+| pvp:sanctuary                     | Current zone is PVP sanctuary                                                         | Y  |
+| qfc:\<questid>                    | C\_QuestLog.IsQuestFlaggedCompleted                                                   | Y  |
+| race:\<raceName>                  | any return value from UnitRace(unit), default player                                  | Y  |
+| raid                              | unit is in our raid, default "target", blame Blizzard                                 | Y  |
+| random:\<percent>                 | random roll percentage chance, 1-100                                                  | Y  |
+| realm:\<realmName>                | as returned by /dump GetRealmName()                                                   | Y  |
+| resting                           |                                                                                       | Y  |
+| role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                                                | Y  |
+| sameunit:\<unit>                  | unit (default player) and argument are the same unit                                  | Y  |
 | season:\<season>                  | spring, summer, fall or winter (northern hemisphere)                                  |    |
-| sex:\<n>                          | 2 = male, 3 = female, blame Blizzard                                                  | *  |
-| shapeshift                        | player is shapeshifted                                                                | *  |
+| sex:\<n>                          | 2 = male, 3 = female, blame Blizzard                                                  | Y  |
+| shapeshift                        | player is shapeshifted                                                                | Y  |
 | spec:\<specNum>                   | 1/2/3/4                                                                               |    |
 | spec:\<specID>                    | See [SpecializationID](https://warcraft.wiki.gg/wiki/SpecializationID)                |    |
 | spec:\<specRole>                  | DAMAGER/HEALER/TANK                                                                   |    |
-| stationary:\<seconds>             | not moving for seconds or longer                                                      | *  |
-| stealthed                         | player is stealthed                                                                   | *  |
-| submerged                         | in water, not floating                                                                | *  |
-| swimming                          | in water, includes floating                                                           | *  |
+| stationary:\<seconds>             | not moving for seconds or longer                                                      | Y  |
+| stealthed                         | player is stealthed                                                                   | Y  |
+| submerged                         | in water, not floating                                                                | Y  |
+| swimming                          | in water, includes floating                                                           | Y  |
 | tracking:\<name>                  | same as on the minimap button menu, e.g. "Find Herbs"                                 |    |
-| true                              |                                                                                       | *  |
-| waterwalking                      | can walk on water (mount equipment or buff)                                           | *  |
+| true                              |                                                                                       | Y  |
+| waterwalking                      | can walk on water (mount equipment or buff)                                           | Y  |
 | xmog:\<setName or setID\>         | transmog set is active                                                                |    |
 | xmog:\<outfitName>                | transmog outfit (user-created set) is active                                          |    |
 
