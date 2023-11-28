@@ -272,7 +272,6 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | name:\<characterName>             | unit has specified name, default player                                               | Y  |
 | outdoors                          |                                                                                       | Y  |
 | party                             | unit is in our party, default target                                                  | Y  |
-
 | pcall:\<code>                     | run some arbitrary LUA script and check if the value is true                          | Y  |
 | pet                               | unit has a pet, default player                                                        | Y  |
 | pet:\<petName>                    | unit has pet with specified name                                                      | Y  |
@@ -293,6 +292,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | resting                           |                                                                                       | Y  |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                                                | Y  |
 | sameunit:\<unit>                  | unit (default player) and argument are the same unit                                  | Y  |
+
 | season:\<season>                  | spring, summer, fall or winter (northern hemisphere)                                  |    |
 | sex:\<n>                          | 2 = male, 3 = female, blame Blizzard                                                  | Y  |
 | shapeshift                        | player is shapeshifted                                                                | Y  |
