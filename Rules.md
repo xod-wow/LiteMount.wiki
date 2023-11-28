@@ -46,17 +46,20 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Faction                     | Player faction                         |
 | Flyable area                | Current area allows flying             |
 | Gathered recently           | Gathered a herb/ore in the last 30 seconds  |
+| Holiday                     | Blizzard holiday event is currently active  |
 | In a Party or Raid Group    |                                        |
 | Instance                    | Current instance. Note that LiteMount learns instances as you enter them  |
+| Level                       | At maximum level (currenly 70)         |
 | Map                         | In-game location based on what the current map is  |
-| Max Level                   | At maximum level (currenly 70)         |
-| Modifier Key                | Alt / Control / Shift or any modifier key is being held down  |
+| Modifier Key                | Modifier key is being held down  |
 | PvP                         | PvP flagged or in a PvP zone           |
 | Resting                     | In a rest area (e.g., a town)          |
-| Sex                         | Female / Male                          |
+| Season                      | Current season of the year (Northern Hemisphere)  |
+| Sex                         | Female / Male  (sorry WoW has no other options currently)  |
 | Specialization              | Current class talent specialization    |
 | Swimming                    | Swimming on or under the water         |
 | Talent loadout              | Currently active talent loadout (by name)  |
+| Transmog                    | Transmog outfit or set active  |
 | __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options#conditions) possibilities  |
 
 
