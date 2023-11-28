@@ -221,12 +221,12 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                 |
 | covenant:\<id or name>            | player is a member of covenant                        |
 | dead                              | unit is dead, default player                          |
-| difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://wow.gamepedia.com/DifficultyID)  |
+| difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://warcraft.wiki.gg/wiki/DifficultyID)  |
 | dragonridable                     | Can Dragonride in current area and know Dragonriding  |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52 |
 | elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true  |
 | equipped:\<itemID>                | includes mount equipment                              |
-| equipped:\<itemType>              | [Item Types](https://wow.gamepedia.com/ItemType)      |
+| equipped:\<itemType>              | [Item Types](https://warcraft.wiki.gg/wiki/ItemType)      |
 | exists                            | unit exists, default target                           |
 | extra                             | player has extra action button                        |
 | extra:\<spellID>                  | player has extra action button with given spell       |
@@ -238,7 +238,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | flying                            | currently flying (on a flying mount)                  |
 | form                              | In a shapeshift form                                  |
 | form:slow                         | Slow druid Travel Form from being cast in combat      |
-| form:\<formID>                    | see [GetShapeshiftForm](https://wow.gamepedia.com/API_GetShapeshiftForm)  |
+| form:\<formID>                    | see [GetShapeshiftForm](https://warcraft.wiki.gg/wiki/API_GetShapeshiftForm)  |
 | group                             | player is in a party or raid group                    |
 | group:party                       | player is in a party group                            |
 | group:raid                        | player is in a raid group                             |
@@ -266,7 +266,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | party                             | unit is in our party, default target                  |
 | pet                               | unit has a pet, default player                        |
 | pet:\<petName>                    | unit has pet with specified name                      |
-| pet:\<petFamily>                  | See [UnitCreatureFamily](https://wow.gamepedia.com/API_UnitCreatureFamily)  |
+| pet:\<petFamily>                  | See [UnitCreatureFamily](https://warcraft.wiki.gg/wiki/API_UnitCreatureFamily)  |
 | playermodel:\<modelFileID>        | player 3D model uses given file ID. "/litemount playermodel" to show current.  |
 | profession:\<id or name>          | Player has specified profession                       |
 | pvp                               | unit is pvp flagged, default player                   |
@@ -287,7 +287,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | sex:\<n>                          | 2 = male, 3 = female                                  |
 | shapeshift                        | player is shapeshifted                                |
 | spec:\<specNum>                   | 1/2/3/4                                               |
-| spec:\<specID>                    | See [SpecializationID](https://wow.gamepedia.com/SpecializationID)  |
+| spec:\<specID>                    | See [SpecializationID](https://warcraft.wiki.gg/wiki/SpecializationID)  |
 | spec:\<specRole>                  | DAMAGER/HEALER/TANK                                   |
 | stealthed                         | player is stealthed                                   |
 | submerged                         | in water, not floating                                |
