@@ -203,7 +203,7 @@ E.g.,
 ```
 IF [instance:1]
   ...
-ENDIF
+END
 ```
 
 ## Conditions
