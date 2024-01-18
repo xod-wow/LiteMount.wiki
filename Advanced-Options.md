@@ -213,7 +213,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | Condition                         | Description                                                                           | Classic?  |
 | ---                               | ---                                                                                   | ---  |
 | achievement:\<achievementID>      | player has completed achievement                                                      |    |
-| advflyable                        | blizzard's dragonriding check                                                         | Y  |
+| advflyable                        | blizzard's dragonriding check                                                         |    |
 | aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player                                | Y  |
 | breathbar                         | player has the breath bar from being underwater                                       | Y  |
 | canexitvehicle                    |                                                                                       | Y  |
