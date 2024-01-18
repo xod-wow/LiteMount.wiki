@@ -262,7 +262,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | loadout:\<name>                   | named talent loadout is active                                                        |    |
 | location:\<name>                  | checks both current map and current instance name                                     | Y  |
 | map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path         | Y  |
-| map:\Y\<uiMapID>                  | prefix with Y to check exactly the current map                                        | Y  |
+| map:*\<uiMapID>                   | prefix with * to check exactly the current map                                        | Y  |
 | maw                               | in The Maw (Shadowlands) zone                                                         | Y  |
 | member:\<name>                    | player is in current party/raid (supports name-realm also)                            | Y  |
 | member:\<btag>                    | you can only look up btags of your battle.net friends                                 | Y  |
