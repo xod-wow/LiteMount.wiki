@@ -18,6 +18,7 @@ Settings
 * [Settings](Settings)
 
 Reporting a Bug
+* [Debugging](https://github.com/xod-wow/LiteMount/wiki/Debugging)
 * [Reporting a Bug](https://github.com/xod-wow/LiteMount/wiki/Report-Bug)
 
 FAQs:
