@@ -27,6 +27,7 @@ FAQs:
 * [Crusader Aura](Crusader-Aura)
 * [Disabling Mounts](Disabling-Mounts)
 * [Ghost Wolf (Shamans)](Ghost-Wolf-(Shamans))
+* [Running Wild (Worgen)](Running-Wild)
 * [Instances List](Instances-List)
 * [Passenger Mounts](Passenger-Mounts-When-Grouped)
 * [Soulshape (Night Fae Covenant)](Soulshape-(Night-Fae-Covenant))
