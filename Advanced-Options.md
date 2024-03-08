@@ -57,6 +57,7 @@ The format of a LiteMount action list is:
 - `Mount MOUNTS`
 - `PreCast SPELLS`
 - `PreUse ITEMS`
+- `PriorityMount MOUNTS`
 - `Script SCRIPTLINE`
 - `SmartMount MOUNTS`
 - `Spell SPELLS`
@@ -67,7 +68,7 @@ The format of a LiteMount action list is:
  
 ## MOUNTS parameter
 
-The `Mount` and `SmartMount` actions take a MOUNTS parameter.
+The `Mount`, `PriorityMount` and `SmartMount` actions take a MOUNTS parameter.
 
 The parameter is a comma separated list of mount selections, all of which
 must match ("AND") for a mount to be included. Selections may additionally be separated with /
@@ -112,9 +113,11 @@ All other limits filter the considered set to those mounts who match the new sel
 The Endlimit action reverts the list of mounts to that prior to the most recent Limit action.
 
  
-## Mount vs SmartMount
+## Mount vs PriorityMount vs SmartMount
 
 The Mount action randomly chooses from all of the matching mounts, ignoring priority.
+
+The PriorityMount randomly chooses from all of the matching mounts, with priority.
 
 The SmartMount action is location-aware and uses priority. It will look for the type
 of mount that is best for the current situation (Ground / Flying /
