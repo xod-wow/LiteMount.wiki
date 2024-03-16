@@ -151,7 +151,7 @@ Attempts to copy the mount of your target.
 
 Dismount if mounted. This includes canceling mount-like forms.
 
-For druids, if you are in Travel Form the Dismount action will attempt to put you back in the form you were most recently in.
+For druids, the Dismount action will attempt to put you back in the form you were most recently in if you have that option enabled.
 
 ## LeaveVehicle
 
