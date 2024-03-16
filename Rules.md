@@ -71,8 +71,13 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Priority Mount          | Randomly summon a mount, with priority (but ignoring situation). |
 | Random Mount            | Randomly summon a mount, ignoring priority and situation. |
 | Limit Mounts            | Limit the mounts chosen by all later rules and the default actions.  |
-| Exclude Mounts          | Remove mounts from those available to all later rules.  |
 | Include Mounts          | Add mounts to those available to all later rules.  |
+| Exclude Mounts          | Remove mounts from those available to all later rules.  |
+| Cast Spell              | Cast a spell specified by name or ID.  |
+| Use Item                | Use an item specified by name, ID or equipment slot number.  |
+| Set Up Pre-cast Spell   | Set a spell to cast before summoning journal mounts. Skipped if the spell is not castable.  |
+| Set Up Pre-use Item     | Set an item to use before summoning journal mounts. No checks are done for usability.  |
+
 
 ### Action Argument
 
