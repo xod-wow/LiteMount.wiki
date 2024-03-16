@@ -79,7 +79,7 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Set Up Pre-use Item     | Set an item to use before summoning journal mounts. No checks are done for usability.  |
 
 
-### Action Argument
+### Mount Actions Argument
 
 The rule action argument allows you to specify which mounts you want to apply the action to:
 
@@ -89,3 +89,13 @@ The rule action argument allows you to specify which mounts you want to apply th
 | Group                   | All mounts in a group defined in the [Groups](Groups) settings  |
 | Flag                    | All mounts matching one of the primary flags SWIM, FLY, RUN  |
 | NONE                    | Match nothing, only useful for Limit  |
+
+
+### Cast Actions Argument
+
+Specify a spell by name or spell ID number. Only one spell can be specified.
+
+
+### Use Actions Argument
+
+Specify an item to use, by item name, item ID number or equipment slot ID number. Only one item can be specified.
