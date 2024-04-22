@@ -228,6 +228,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | advflyable                        | blizzard's dragonriding check                                                         |    |
 | aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player                                | Y  |
 | breathbar                         | player has the breath bar from being underwater                                       | Y  |
+| btn:\<n>                          | mousebutton clicked for macros, must include `/lmt savebtn`                           | Y  |
 | canexitvehicle                    |                                                                                       | Y  |
 | channeling                        | unit is channeling a spell, default player                                            | Y  |
 | channeling:\<spell id or name>    | unit is channeling the given spell, default player                                    | Y  |
