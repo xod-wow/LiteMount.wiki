@@ -223,8 +223,8 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
 | Condition                         | Description                                                                           | Classic?  |
 | ---                               | ---                                                                                   | ---  |
-| activethreat                      | Active threat on current map? Currently only N'Zoth Incursions                        |    |
 | achievement:\<achievementID>      | player has completed achievement                                                      |    |
+| activethreat                      | Active threat on current map? Currently only N'Zoth Incursions                        |    |
 | advflyable                        | blizzard's dragonriding check                                                         |    |
 | aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player                                | Y  |
 | breathbar                         | player has the breath bar from being underwater                                       | Y  |
