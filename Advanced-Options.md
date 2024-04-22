@@ -230,6 +230,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | breathbar                         | player has the breath bar from being underwater                                       | Y  |
 | canexitvehicle                    |                                                                                       | Y  |
 | channeling                        | unit is channeling a spell, default player                                            | Y  |
+| channeling:\<spell id or name>    | unit is channeling the given spell, default player                                    | Y  |
 | class:\<classname>                | any return from UnitClass(unit), default player                                       | Y  |
 | click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                                                 | Y  |
 | covenant:\<id or name>            | player is a member of shadowlands covenant                                            |    |
