@@ -3,8 +3,17 @@ You can call LiteMount from your own macros with one of these (for each of the 1
 ```
 /litemount savebtn
 /click LM_B1
+```
+```
+/litemount savebtn
 /click LM_B2
+```
+```
+/litemount savebtn
 /click LM_B3
+```
+```
+/litemount savebtn
 /click LM_B4
 ```
 
