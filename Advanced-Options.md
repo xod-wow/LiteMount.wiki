@@ -7,20 +7,19 @@ four LiteMount key bindings.
 
 ## Example
 
-This is the default action list from LiteMount 10.2.5-10:
+This is the default action list from LiteMount 11.0.0-4:
 
 ```
 LeaveVehicle
 Dismount [nofalling]
 CopyTargetsMount
 ApplyRules
+SwitchFlightStyle [mod:rshift]
 IF [mod:shift]
     IF [submerged]
         Limit -SWIM
-    ELSEIF [dragonridable]
-        Limit -DRAGONRIDING
-    ELSEIF [flyable]
-        Limit -FLY
+    ELSEIF [dragonridable][flyable]
+        Limit -DRAGONRIDING/FLY
     ELSEIF [floating]
         Limit -SWIM
     END
