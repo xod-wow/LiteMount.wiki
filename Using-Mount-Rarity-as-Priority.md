@@ -1,4 +1,4 @@
-Thanks to the amazing people at [DataForAzeroth](https://www.dataforazeroth.com/collections/mounts/) LiteMount knows what percentage of WoW accounts have collected each mount - it's rarity. Using the LiteMount [General settings](/Settings#general) you can use this to determine how often to summon each mount, with rarer mounts being summoned more frequently.
+Thanks to the amazing people at [DataForAzeroth](https://www.dataforazeroth.com/collections/mounts/) LiteMount knows what percentage of WoW accounts have collected each mount - its rarity. Using the LiteMount [General settings](/Settings#general) you can use this to determine how often to summon each mount, with rarer mounts being summoned more frequently.
 
 ![](images/EnableRarity.jpg)
 
