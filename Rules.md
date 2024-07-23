@@ -13,8 +13,10 @@ action is applied.
 
 If no (mounting) rules match, the default actions are:
 
-1. If SHIFT is held exclude dragonriding mounts (in a dragonriding area), flying mounts (if not swimming) or aquatic mounts (if swimming).
-2. Summon a random mount of the best kind for the current situation, with priority.
+1. If RIGHT SHIFT is held, cast the spell to toggle flight style (Skyriding or Steady Flight).
+1. If LEFT SHIFT is held exclude flying mounts (if not swimming) or aquatic mounts (if swimming).
+1. Summon a random mount of the best kind for the current situation, with priority.
+1. If you are falling, try to use a variety of spells or toys to save yourself.
 
 ## Managing rules
 
@@ -38,28 +40,31 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 ## Rule Conditions
 
-| Condition                   | Description                            |
-| ---                         | ---                                    |
-| Class                       | Player class                           |
-| Covenant                    | Player Shadowlands covenant            |
-| Dragonriding area           | Current area allows dragonriding       |
-| Faction                     | Player faction                         |
-| Flyable area                | Current area allows flying             |
-| Gathered recently           | Gathered a herb/ore in the last 30 seconds  |
-| Holiday                     | Blizzard holiday event is currently active  |
-| In a Party or Raid Group    |                                        |
-| Instance                    | Current instance. Note that LiteMount learns instances as you enter them  |
-| Level                       | At maximum level (currenly 70)         |
-| Map                         | In-game location based on what the current map is  |
-| Modifier Key                | Modifier key is being held down  |
-| PvP                         | PvP flagged or in a PvP zone           |
-| Resting                     | In a rest area (e.g., a town)          |
-| Season                      | Current season of the year (Northern Hemisphere)  |
+| Condition                   | Description                                          |
+| ---                         | ---                                                  |
+| Class                       | Player class                                         |
+| Covenant                    | Player Shadowlands covenant                          |
+| Difficulty                  | Difficulty of the current instance                   |
+| Faction                     | Player faction                                       |
+| Flying area                 | Current area and flight style allows steady flight   |
+| Gathered recently           | Gathered a herb/ore in the last 30 seconds           |
+| Holiday                     | Blizzard holiday event is currently active           |
+| In a Party or Raid Group    |                                                      |
+| Instance                    | Current instance. LiteMount learns instances as you enter them  |
+| Level                       | At maximum level for expansion                       |
+| Map                         | In-game location based on what the current map is    |
+| Modifier key                | Modifier key is being held down                      |
+| Mouse button clicked        | Only works if LiteMount is activated by its macro from an action bar  |
+| PvP                         | PvP flagged or in a PvP zone                         |
+| Race                        | Player race                                          |
+| Resting                     | In a rest area (e.g., a town)                        |
+| Season                      | Current season of the year (Northern Hemisphere)     |
 | Sex                         | Female / Male  (sorry WoW has no other options currently)  |
-| Specialization              | Current class talent specialization    |
-| Swimming                    | Swimming on or under the water         |
-| Talent loadout              | Currently active talent loadout (by name)  |
-| Transmog                    | Transmog outfit or set active  |
+| Skyriding area              | Current area and flight style allows Skyriding       |
+| Specialization              | Current class talent specialization                  |
+| Swimming                    | Swimming on or under the water                       |
+| Talent loadout              | Currently active talent loadout (by name)            |
+| Transmog                    | Transmog outfit or set active                        |
 | __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options#conditions) possibilities  |
 
 
