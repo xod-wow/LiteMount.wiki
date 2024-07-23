@@ -24,7 +24,7 @@ Reporting a Bug
 FAQs:
 * [Cat Form (Druids)](Cat-Form-(Druids))
 * [Chauffeur Mounts](Chauffeur-Mounts)
-* [Crusader Aura](Crusader-Aura)
+* [Cast a Spell Before Mounting](Cast-a-Spell-Before-Mounting)
 * [Disabling Mounts](Disabling-Mounts)
 * [Ghost Wolf (Shamans)](Ghost-Wolf-(Shamans))
 * [Running Wild (Worgen)](Running-Wild)
