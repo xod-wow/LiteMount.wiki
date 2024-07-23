@@ -36,10 +36,9 @@ You can filter the list of mounts by using the drop-down menu and search box at 
 
 You can individually toggle these flags, restricted by what the mount is capable of:
 
+* Aquatic
 * Ground
 * Flying
-* Aquatic
-* Dragonriding
 
 A flag you have changed from the default will have a red background on the checkbox.
 
