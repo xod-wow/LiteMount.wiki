@@ -69,6 +69,7 @@ The format of a LiteMount action list is:
 - `SmartMount MOUNTS`
 - `Spell SPELLS`
 - `Stop`
+- `SwitchFlightStyle`
 - `Use ITEMS`
 - `IF / ELSEIF / ELSE / END`
 
@@ -98,6 +99,7 @@ All other selections are either an exact mount name, a mount flag to match, or a
 - FLY
 - SWIM
 - DRAGONRIDING
+- RIDEALONG
 - SLOW (set on RUN mounts that are slow, e.g. the heirloom chauffeurs)
 - JOURNAL (mounts from the Mount Journal, nothing extra)
 - FAVORITES
@@ -128,7 +130,7 @@ The PriorityMount randomly chooses from all of the matching mounts, with priorit
 
 The SmartMount action is location-aware and uses priority. It will look for the type
 of mount that is best for the current situation (Ground / Flying /
-Aquatic / Dragonriding) and choose a mount of that type from the filtered mounts.
+Aquatic) and choose a mount of that type from the filtered mounts.
 
 
 ## ApplyRules
@@ -221,10 +223,10 @@ END
 These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 
 | Condition                         | Description                                                                           | Classic?  |
-| ---                               | ---                                                                                   | ---  |
+| ---                               | ---                                                                                   | --- |
 | achievement:\<achievementID>      | player has completed achievement                                                      |    |
 | activethreat                      | Active threat on current map? Currently only N'Zoth Incursions                        |    |
-| advflyable                        | blizzard's dragonriding check                                                         |    |
+| advflyable                        | blizzard's skyriding check.                                                           |    |
 | aura:\<spell>                     | buff or debuff (name or ID) is on unit, default player                                | Y  |
 | breathbar                         | player has the breath bar from being underwater                                       | Y  |
 | btn:\<n>                          | mousebutton clicked for macros, must include `/lmt savebtn`                           | Y  |
@@ -236,8 +238,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | covenant:\<id or name>            | player is a member of shadowlands covenant                                            |    |
 | dead                              | unit is dead, default player                                                          | Y  |
 | difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://warcraft.wiki.gg/wiki/DifficultyID)  | Y  |
-| dragonridable                     | Can dragonride in current area and know dragonriding                                  |    |
-| dragonriding                      | Currently mounted on a dragonriding mount                                             |    |
+| dragonridable                     | Can skyride  and know skyriding                                                       |    |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52                                 | Y  |
 | elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true                          | Y  |
 | equipped:\<itemID>                | includes mount equipment                                                              | Y  |
@@ -248,6 +249,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | faction:Horde or faction:Alliance |                                                                                       | Y  |
 | falling                           | falling for more than 0.5 seconds                                                     | Y  |
 | false                             |                                                                                       | Y  |
+[ flightstyle:steady/skyriding      | current flight style                                                                  |    |
 | floating                          | on the water surface, based on jumping out                                            | Y  |
 | flyable                           | currrent area allows flying                                                           | Y  |
 | flying                            | currently flying (on a flying mount)                                                  | Y  |
