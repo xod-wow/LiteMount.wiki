@@ -5,7 +5,9 @@
 1. Bind a key to "LiteMount Key Binding 1" (and the other 3 if you want to use [Rules](Rules)).
 1. Push the key to summon a random location-aware mount, or dismount you if you are mounted.
 
-Holding SHIFT while pushing the key will force a ground mount in a flying area, or a flying mount if you are swimming.
+Holding LEFT SHIFT while pushing the key will force a ground mount in a flying area, or a flying mount if you are swimming.
+
+Holding RIGHT SHIFT while pushing the key will cast the spell to toggle flight styles between Skyriding and Steady Flight.
 
 Pressing the key while moving will summon an instant-cast mount such as Travel Form, Ghost Wolf or Flying Broom – if you know any.
 
