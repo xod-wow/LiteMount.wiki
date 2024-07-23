@@ -16,6 +16,7 @@ On the __General__ options panel you can set:
 1. Whether to restore druid forms when dismounting.
 1. Whether to summon mounts based on rarity (how many people have them) instead of priorities you set.
 1. Whether to announce mount summons in chat or on-screen.
+1. Whether to display flight style changes on-screen.
 1. How long to keep using the same random mount before selecting a new one.
 1. Whether to print debugging output to the chat window (this is really only useful for me).
 
