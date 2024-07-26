@@ -8,3 +8,5 @@ If you know how to write WoW macros, you can instead get LiteMount to run your o
 
 1. Open the LiteMount options to the __Macro : Unavailable__ panel.
 1. Type your new macro into the text box.
+
+ This does not work when activating LiteMount using a macro on an action bar, due to Blizzard preventing macros from calling other macros.
