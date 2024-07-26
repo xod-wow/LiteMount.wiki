@@ -160,10 +160,14 @@ Leave vehicle if in one.
 
 ## Macro
 
+Does nothing when activating LiteMount using a macro on an action bar.
+
 Run the "Unavailable" macro from the LiteMount settings. See the Script
 action if you want to run your own script line.
 
 ## PreCast SPELLS
+
+Has no effect when activating LiteMount using a macro on an action bar.
 
 The SPELLS parameter is a comma-separated list of spell names or spell
 IDs to attempt to cast before summoning a Mount Journal mount. You can use this to
@@ -173,12 +177,16 @@ turn on Crusader Aura, Path of Frost, or Water Walking (as examples). E.g.,
 
 ## PreUse ITEMS
 
+Has no effect when activating LiteMount using a macro on an action bar.
+
 The ITEMS parameter is a comma-separated list of items (see "Use" action for details)
 to attempt to use before summoning a Mount Journal mount.
 
 `PreUse Prismatic Bauble`
 
 ## Script SLASHCOMMAND
+
+Has no effect when activating LiteMount using a macro on an action bar.
 
 Run a slash command exactly as if you had typed it into the chat box. You must include the entire line including the starting /.
 
