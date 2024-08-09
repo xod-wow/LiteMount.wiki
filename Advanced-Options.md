@@ -7,7 +7,7 @@ four LiteMount key bindings.
 
 ## Example
 
-This is the default action list from LiteMount 11.0.0-4:
+This is the default action list from LiteMount 11.0.0-16:
 
 ```
 LeaveVehicle
@@ -18,7 +18,7 @@ SwitchFlightStyle [mod:rshift]
 IF [mod:shift]
     IF [submerged]
         Limit -SWIM
-    ELSEIF [dragonridable][flyable]
+    ELSEIF [flyable]
         Limit -DRAGONRIDING/FLY
     ELSEIF [floating]
         Limit -SWIM
@@ -246,7 +246,6 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | covenant:\<id or name>            | player is a member of shadowlands covenant                                            |    |
 | dead                              | unit is dead, default player                                                          | Y  |
 | difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://warcraft.wiki.gg/wiki/DifficultyID)  | Y  |
-| dragonridable                     | Can skyride  and know skyriding                                                       |    |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52                                 | Y  |
 | elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true                          | Y  |
 | equipped:\<itemID>                | includes mount equipment                                                              | Y  |
@@ -259,7 +258,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | false                             |                                                                                       | Y  |
 [ flightstyle:steady/skyriding      | current flight style                                                                  |    |
 | floating                          | on the water surface, based on jumping out                                            | Y  |
-| flyable                           | currrent area allows flying                                                           | Y  |
+| flyable                           | current area allows flying and you know the required skill                            | Y  |
 | flying                            | currently flying (on a flying mount)                                                  | Y  |
 | form                              | In a shapeshift form                                                                  | Y  |
 | form:slow                         | Slow druid Travel Form from being cast in combat                                      | Y  |
