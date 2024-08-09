@@ -46,7 +46,9 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Covenant                    | Player Shadowlands covenant                          |
 | Difficulty                  | Difficulty of the current instance                   |
 | Faction                     | Player faction                                       |
-| Flying area                 | Current area and flight style allows steady flight   |
+| Falling                     | Falling for more than 1 second                       |
+| Flight style                | Skyriding or Steady Flight                           |
+| Flying area                 | Current area and skill allows flying                 |
 | Gathered recently           | Gathered a herb/ore in the last 30 seconds           |
 | Holiday                     | Blizzard holiday event is currently active           |
 | In a Party or Raid Group    |                                                      |
@@ -60,7 +62,6 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Resting                     | In a rest area (e.g., a town)                        |
 | Season                      | Current season of the year (Northern Hemisphere)     |
 | Sex                         | Female / Male  (sorry WoW has no other options currently)  |
-| Skyriding area              | Current area and flight style allows Skyriding       |
 | Specialization              | Current class talent specialization                  |
 | Swimming                    | Swimming on or under the water                       |
 | Talent loadout              | Currently active talent loadout (by name)            |
