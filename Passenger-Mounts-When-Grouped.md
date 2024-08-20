@@ -10,7 +10,10 @@ If you want to summon passenger-capable mounts when grouped you will need to cre
 
 1. In the Edit Rule window:
     * Set the first condition to "In a party or raid group".
-    * Set the action type (left menu) to Mount and the action argument (right menu) to your Group : PASSENGER.
+    * Set the action type (left menu) to either:
+      * "Mount", if you want to always choose randomly; or
+      * "Smart Priority Mount", if you want to choose flying mounts in flying areas, etc
+    * Set the action argument (right menu) to your Group : PASSENGER.
 
 1. Click Okay to close the Edit window.
 
