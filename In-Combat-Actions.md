@@ -2,7 +2,7 @@ LiteMount cannot mount in combat, due to restrictions Blizzard place on what Add
 
 It has a default set of combat actions that will dismount you, exit vehicles, or cast Travel Form or Ghost Wolf. This does not work when activating LiteMount using a macro on an action bar, due to Blizzard preventing macros from calling other macros.
 
-There is also a special override for the Tindral Sageswift encounter in the Amirdrassil raid (Dragonflight) to summon a dragonriding mount.
+There is also a special override for the Tindral Sageswift encounter in the Amirdrassil raid (Dragonflight) to summon a dragonriding mount, and also for combat actions in The Dawnbreaker dungeon from The War Within.
 
 ![](images/Macro-Combat.jpg)
 
