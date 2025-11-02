@@ -2,7 +2,7 @@ LiteMount cannot mount in combat, due to restrictions Blizzard place on what Add
 
 It has a default set of combat actions that will dismount you, exit vehicles, or cast Travel Form or Ghost Wolf. This does not work when activating LiteMount using a macro on an action bar, due to Blizzard preventing macros from calling other macros.
 
-There is also a special override for some sitatutions where you can mount in combat (Tindral Sageswift, Dawnbreaker, Dimensius).
+There is also a special override for some situations where you can mount in combat (Tindral Sageswift, Dawnbreaker, Dimensius).
 
 ![](images/Macro-Combat.jpg)
 
