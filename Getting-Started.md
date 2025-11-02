@@ -1,4 +1,6 @@
-1. Open the LiteMount "General" options panel in the Blizzard settings, or type "/litemount" into the chat entry box and select "General".
+1. Either:
+   1. Open the Blizzard "Options" menu, select the "AddOns" tab, then select "General" under the "LiteMount" category.
+   1. Type "/litemount" into the chat entry box and select "General" under the "LiteMount" category.
 1. Bind a key to "LiteMount Key Binding 1" (and the other 3 if you want to use [Rules](Rules)).
 1. Push the key to summon a random location-aware mount, or dismount you if you are mounted.
 
