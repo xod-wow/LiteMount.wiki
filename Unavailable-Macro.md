@@ -6,7 +6,10 @@ This might be because you can't mount in the current location, or because you ar
 
 If you know how to write WoW macros, you can instead get LiteMount to run your own actions when nothing else is available. To do so:
 
-1. Open the LiteMount options to the __Macro : Unavailable__ panel.
+1. Open the LiteMount options to the __Macros__ panel.
+1. Select the "Unvailable" tab.
+1. Select either your current character or a class.
 1. Type your new macro into the text box.
+1. Check the "Enable" box.
 
- This does not work when activating LiteMount using a macro on an action bar, due to Blizzard preventing macros from calling other macros.
+This does not work when activating LiteMount using a macro on an action bar, due to Blizzard preventing macros from calling other macros.
