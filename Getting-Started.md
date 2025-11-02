@@ -1,3 +1,4 @@
+![](images/Keybindings.jpg)
 1. Either:
    1. Open the Blizzard "Options" menu, select the "AddOns" tab, then select "General" under the "LiteMount" category.
    1. Type "/litemount" into the chat entry box and select "General" under the "LiteMount" category.
