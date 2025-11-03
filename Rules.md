@@ -42,13 +42,18 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 
 | Condition                   | Description                                          |
 | ---                         | ---                                                  |
+| Character name              | Player name matches                                  |
 | Class                       | Player class                                         |
 | Covenant                    | Player Shadowlands covenant                          |
 | Difficulty                  | Difficulty of the current instance                   |
+| D.R.I.V.E. area             | D.R.I.V.E. avaialble in Undermine                    |
+| Equipped                    | Item with specified item ID is equipped              |
+| Extra Action Button 1       | Extra action button has a specific spell             |
 | Faction                     | Player faction                                       |
 | Falling                     | Falling for more than 1 second                       |
 | Flight style                | Skyriding or Steady Flight                           |
 | Flying area                 | Current area and skill allows flying                 |
+| Friend in group             | Specified battle.net friend is in party or raid      |
 | Gathered recently           | Gathered a herb/ore in the last 30 seconds           |
 | Holiday                     | Blizzard holiday event is currently active           |
 | In a Party or Raid Group    |                                                      |
@@ -56,15 +61,21 @@ Once you are happy with your rule, click the __Okay__ button to confirm it. Othe
 | Level                       | At maximum level for expansion                       |
 | Map                         | In-game location based on what the current map is    |
 | Modifier key                | Modifier key is being held down                      |
+| Mounted                     |                                                      |
 | Mouse button clicked        | Only works if LiteMount is activated by its macro from an action bar  |
+| Mythic Keystone             | Active Mythic Plus keystone level                    |
+| Profession                  | Player knows profession                              |
 | PvP                         | PvP flagged or in a PvP zone                         |
 | Race                        | Player race                                          |
 | Resting                     | In a rest area (e.g., a town)                        |
 | Season                      | Current season of the year (Northern Hemisphere)     |
 | Sex                         | Female / Male  (sorry WoW has no other options currently)  |
 | Specialization              | Current class talent specialization                  |
+| Spell known                 |                                                      |
 | Swimming                    | Swimming on or under the water                       |
-| Talent loadout              | Currently active talent loadout (by name)            |
+| Timerunning                 | E.g., Legion Remix or Mop Remix                      |
+| Title                       |                                                      |
+| Tracking                    | Minimap tracking enabled                             |
 | Transmog                    | Transmog outfit or set active                        |
 | __Advanced__                | A manually entered condition from the [Advanced Options](Advanced-Options#conditions) possibilities  |
 
