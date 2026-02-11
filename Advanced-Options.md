@@ -58,6 +58,9 @@ The format of a LiteMount action list is:
 - `CancelAura SPELLS`
 - `CopyTargetsMount`
 - `Dismount`
+- `Downshift`
+- `Falling`
+- `ForceNewRandom`
 - `Limit LIMITS / Endlimit`
 - `LeaveVehicle`
 - `Macro`
@@ -124,7 +127,7 @@ The Endlimit action reverts the list of mounts to that prior to the most recent 
  
 ## Mount vs PriorityMount vs SmartMount
 
-The Mount action randomly chooses from all of the matching mounts, ignoring priority.
+The Mount action randomly chooses from all of the matching mounts, ignoring priority. This includes ignoring priority 0 (disabled).
 
 The PriorityMount randomly chooses from all of the matching mounts, with priority.
 
@@ -137,13 +140,6 @@ Aquatic) and choose a mount of that type from the filtered mounts.
 
 Evaluate the rules from the [Rules](Rules) options panel.
 
-## CancelAura SPELLS
-
-The SPELLS parameter is a comma-separated list of buff names or buff spell
-IDs to cancel. CancelAura will only cancel spells that you are able to reapply,
-meaning it won't (for example) cancel Slow Fall someone else cast on you if you aren't a
-mage.
-
 ## CopyTargetsMount
 
 Attempts to copy the mount of your target.
@@ -153,6 +149,14 @@ Attempts to copy the mount of your target.
 Dismount if mounted. This includes canceling mount-like forms.
 
 For druids, the Dismount action will attempt to put you back in the form you were most recently in if you have that option enabled.
+
+## Downshift
+
+Exclude the best type of mount for the current situation. So if you are in a flyable area, exclude flying mounts, etc.
+
+## Falling
+
+Try to cast one of the "save me if I'm falling" spells or items from the Falling config options panel. Does not detect if you are falling, just runs the actions. You would normally use this with a `[falling]` condition check.
 
 ## LeaveVehicle
 
@@ -206,6 +210,10 @@ with "double quotes". The first one that is known and usable is cast.
 
 Stop processing and don't perform any action.
 
+## SwitchFlightStyle
+
+Cast the spell to switch back and forth between Steady Flight and Skyriding.
+
 ## Use ITEMS
 
 The ITEMS parameter is a comma-separated list of item IDs, item names,
@@ -240,13 +248,15 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | btn:\<n>                          | mousebutton clicked for macros, must include `/lmt savebtn`                           | Y  |
 | canexitvehicle                    |                                                                                       | Y  |
 | channeling                        | unit is channeling a spell, default player                                            | Y  |
-| channeling:\<spell id or name>    | unit is channeling the given spell, default player                                    | Y  |
 | class:\<classname>                | any return from UnitClass(unit), default player                                       | Y  |
 | click:\<arg\>                     | for macro users, `/click LM_Bn <arg>`                                                 | Y  |
 | covenant:\<id or name>            | player is a member of shadowlands covenant                                            |    |
+| cursor:\<pos>[/edge]              | cursor position TOP/BOTTOM/LEFT/RIGHT/TOPLEFT/etc. With /edge at edge                 | Y  |
 | dead                              | unit is dead, default player                                                          | Y  |
-| difficulty:\<difficultyID>        | Instance difficulty. See [difficulty ID](https://warcraft.wiki.gg/wiki/DifficultyID)  | Y  |
+| difficulty:\<difficultyID>        | instance difficulty. See [difficulty ID](https://warcraft.wiki.gg/wiki/DifficultyID)  | Y  |
 | draw:\<x>/\<y>                    | random, x chances in y, deck-of-cards style, max y=52                                 | Y  |
+| driveable                         | can use D.R.I.V.E., currently only Undermine                                          |    |
+| driving                           | in a D.R.I.V.E. mount, currently only G-99 Breakneck                                  |    |
 | elapsed:\<n>                      | \<n> seconds have elapsed since this condition was last true                          | Y  |
 | equipped:\<itemID>                | includes mount equipment                                                              | Y  |
 | equipped:\<itemType>              | [Item Types](https://warcraft.wiki.gg/wiki/ItemType)                                  | Y  |
@@ -261,8 +271,10 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | flyable                           | current area allows flying and you know the required skill                            | Y  |
 | flying                            | currently flying (on a flying mount)                                                  | Y  |
 | form                              | In a shapeshift form                                                                  | Y  |
-| form:slow                         | Slow druid Travel Form from being cast in combat                                      | Y  |
+| form:slow                         | slow druid Travel Form from being cast in combat                                      | Y  |
 | form:\<formID>                    | see [GetShapeshiftForm](https://warcraft.wiki.gg/wiki/API_GetShapeshiftForm)          | Y  |
+| friend                            | is a battle.net friend in current group/raid                                          | Y  |
+| friend:\<battleTag>               | is friend with given battletag in current raid/group                                  | Y  |
 | gather or gather:\<type>          | gathered in the last 30 seconds, type can be "herb" or "ore"                          | Y  |
 | group                             | player is in a party or raid group                                                    | Y  |
 | group:party                       | player is in a party group                                                            | Y  |
@@ -277,10 +289,12 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | instance:\<type>                  | One of: arena, pvp, party, raid, scenario                                             | Y  |
 | jump                              | jumped in the last 2 seconds                                                          | Y  |
 | keybind:\<1\|2\|3\|4>             | which LiteMount key binding was pressed                                               | Y  |
+| keystone                          | in an active mythic keystone run                                                      |    |
+| keystone:\<min>/\<max>            | in a mythic keystone with level between min and max (inclusive)                       |    |
 | known:\<spell>                    | spell or talent is known, takes spell IDs or spellbook/talent spell names             | Y  |
 | level                             | player is at maximum level                                                            | Y  |
 | level:\<n>                        | player is specified level                                                             | Y  |
-| level:\<min/max\>                 | player is between the levels given (inclusive)                                        | Y  |
+| level:\<min/max>                  | player is between the levels given (inclusive)                                        | Y  |
 | loadout:\<name>                   | named talent loadout is active                                                        |    |
 | location:\<name>                  | checks both current map and current instance name                                     | Y  |
 | map:\<uiMapID>                    | player is on given map - see /litemount maps, checks along the whole map path         | Y  |
@@ -309,7 +323,7 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | qfc:\<questid>                    | C\_QuestLog.IsQuestFlaggedCompleted                                                   | Y  |
 | race:\<raceName>                  | any return value from UnitRace(unit), default player                                  | Y  |
 | raid                              | unit is in our raid, default "target", blame Blizzard                                 | Y  |
-| random:\<percent>                 | random roll percentage chance, 1-100                                                  | Y  |
+| random:\<percent>                 | random roll percentage chance, 0-100                                                  | Y  |
 | realm:\<realmName>                | as returned by /dump GetRealmName()                                                   | Y  |
 | resting                           |                                                                                       | Y  |
 | role:\<roleName>                  | assigned LFG role, DAMAGER/HEALER/TANK                                                | Y  |
@@ -324,11 +338,13 @@ These can all be prefixed with "no" to reverse the check. E.g., [nopvp]
 | stealthed                         | player is stealthed                                                                   | Y  |
 | submerged                         | in water, not floating                                                                | Y  |
 | swimming                          | in water, includes floating                                                           | Y  |
+| timerunning                       | is timerunning character                                                              |    |
+| title:\<title>                    | player is using title                                                                 | Y  |
 | tracking:\<name>                  | same as on the minimap button menu, e.g. "Find Herbs"                                 |    |
 | true                              |                                                                                       | Y  |
 | waterwalking                      | can walk on water (mount equipment or buff)                                           | Y  |
-| xmog:\<setName or setID>          | transmog set is active                                                                |    |
-| xmog:\<outfitName>                | transmog outfit (user-created set) is active                                          |    |
+| xmog:\<setID>                     | transmog set is active                                                                |    |
+| xmog:\<outfitName>                | transmog outfit (saved slot) is active                                                |    |
 
 
 ## Randomness
