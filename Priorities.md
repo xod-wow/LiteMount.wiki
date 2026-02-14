@@ -18,4 +18,4 @@ To set mount priorities:
 1. Select the __Mounts__ options panel.
 1. From the list of mounts, click the left and right arrows in each mount entry to set the priority for that mount.
 
-You can also use the search box and filter menu to limit the mounts displayed, and then click the left and right arrows in the heading bar to adjust the priority for all of the displayed mounts.
+You can also use the search box and filter menu to limit the mounts displayed, and then use the actions menu at the bottom right to adjust the priority for all of the displayed mounts.
